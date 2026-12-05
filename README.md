@@ -6323,6 +6323,7 @@ Community-maintained leaderboards for tracking and comparing speech models acros
 - [🤗 Open ASR Leaderboard](https://huggingface.co/spaces/hf-audio/open_asr_leaderboard) · [Paper (arXiv 2510.06961)](https://arxiv.org/abs/2510.06961) — Hugging Face community benchmark ranking open and proprietary ASR models by average WER and RTFx across English and multilingual datasets.
 - [Artificial Analysis — Speech-to-Text (Streaming) Leaderboard](https://artificialanalysis.ai/speech-to-text/streaming) — Compares streaming STT models and providers on the AA-WER Streaming index, latency, and pricing.
 - [FFASR Leaderboard (Treble Technologies)](https://huggingface.co/spaces/treble-technologies/ffasr) — Far-field ASR multi-condition benchmark reporting WER and RTFx across noisy, reverberant, and SNR-stratified scenarios (measured & simulated RIRs).
+- [On-Device ASR Benchmark (Yap)](https://github.com/founden-bot/on-device-asr-benchmark) · [Results](https://yapapp.cc/benchmarks) - Reproducible CC BY 4.0 benchmark measuring WER and median inference latency across 25 languages on Apple Silicon (Parakeet TDT v3 vs Whisper large-v3-turbo vs Apple Speech).
 
 ### Voice Cloning & Speaker Privacy
 
