@@ -24,11 +24,28 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 
 | Model | Voice Cloning | ASR | Languages | Streaming | License |
 | :--- | :---: | :---: | :--- | :---: | :--- |
+| [LongCat-AudioDiT2-NAR-3.5B](#longcat-audiodit2-nar-3-5b) | ✅ | ❌ | Chinese, English | ❌ | ![MIT][license-mit] |
+| [MakoraTTS 18M Small](#makoratts-18m-small) | ✅ | ❌ | English | ✅ | ![CC BY 4.0][license-cc-by-4.0] |
+| [VoXtream3](#voxtream3) | ✅ | ❌ | 80 | ✅ | ![CC BY-NC 4.0][license-cc-by-nc-4.0] |
+| [Spero-1](#spero-1) | ❌ | ❌ | English | ✅ | ![Apache 2.0][license-apache-2.0] |
+| [TontaubeV1.1 Turbo](#tontaube-v1-1-turbo) | ✅ | ❌ | 7 | ✅ | ![Other][license-other] |
+| [Quack TTS](#quack-tts) | ❌ | ❌ | English | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [VelvetVoice](#velvetvoice) | ✅ | ❌ | English | ✅ | ![CC BY 4.0][license-cc-by-4.0] |
+| [tiny-voca-english](#tiny-voca-english) | ❌ | ❌ | English | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [Tiny Vanya](#tiny-vanya) | ❌ | ❌ | Russian, English | ❌ | ![OpenRAIL-M][license-openrail-m] |
+| [TontaubeV1.1 Flash](#tontaube-v1-1-flash) | ❌ | ❌ | English | ✅ | ![Apache 2.0][license-apache-2.0] |
+| [Libra-TTS](#libra-tts) | ❌ | ❌ | 16 | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [TontaubeV1.1](#tontaube-v1-1) | ✅ | ❌ | 7 | ✅ | ![Other][license-other] |
+| [VoxMel](#voxmel) | ✅ | ❌ | English, Mandarin | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [Paradee-8M v1.3](#paradee-8m-v1-3) | ❌ | ❌ | 4 | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [PiVo-1.4M](#pivo-1-4m) | ❌ | ❌ | English | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [Iroha-TTS-V1](#iroha-tts-v1) | ✅ | ❌ | Japanese | ❌ | ![Research Only][license-research-only] |
 | [OGG TTS](#ogg-tts) | ✅ | ❌ | 8 | ✅ | ![Fish Audio Community][license-fish-audio-community] |
 | [Ming-3.0-tts-0.5B](#ming-3-0-tts-0-5b) | ✅ | ❌ | 7 | — | ![MIT][license-mit] |
 | [Fish Audio Drama 3](#drama-3) | ✅ | ❌ | 83 | ✅ | ![Fish Audio Community][license-fish-audio-community] |
+| [Reverb-TTS](#reverb-tts) | ✅ | ❌ | 7 | ❌ | ![CC BY-NC 4.0][license-cc-by-nc-4.0] |
 | [Resona](#resona) | ❌ | ❌ | 10 | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [Kova TTS 1](#kova-tts-1) | ✅ | ❌ | English | ✅ | ![Research Only][license-research-only] |
 | [AuK](#auk) | ✅ | ❌ | — | — | ![MIT][license-mit] |
 | [AuK-Flash](#auk-flash) | ✅ | ❌ | — | — | ![MIT][license-mit] |
 | [rumik-oss 1](#rumik-oss-1) | ❌ | ❌ | 22 Indic languages + English | — | ![Other][license-other] |
@@ -50,6 +67,7 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 | [WordVoice-base-0.5B](#wordvoice-base-0-5b) | ✅ | ❌ | 2 | — | ![Apache 2.0][license-apache-2.0] |
 | [FreyaTTS](#freyatts) | ❌ | ❌ | Turkish | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [Inflect-Nano-v2](#inflect-nano-v2) | ❌ | ❌ | English | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [BlueMagpie-TTS](#bluemagpie-tts) | ✅ | ❌ | Mandarin, English | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [Gepard](#gepard) | ✅ | ❌ | English, Spanish, Portuguese, Dutch | ✅ | ![Apache 2.0][license-apache-2.0] |
 | [Higgs Audio v3 TTS](#higgs-audio-v3-tts) | ✅ | ❌ | 102 | ✅ | ![Research Only][license-research-only] |
 | [dots.tts](#dots-tts) | ✅ | ❌ | Multilingual | ❌ | ![Apache 2.0][license-apache-2.0] |
@@ -120,6 +138,573 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 | [Kimi-Audio](#kimi-audio) | ✅ | ✅ | Multi-lingual | ✅ | ![MIT][license-mit]<br>![Apache 2.0][license-apache-2.0] |
 | [eSpeak-NG](#espeak-ng) | ❌ | ❌ | 100+ | ✅ | ![Other][license-other] |
 
+<!-- MODEL:longcat-audiodit2-nar-3-5b.md -->
+<details id="longcat-audiodit2-nar-3-5b">
+<summary>LongCat-AudioDiT2-NAR-3.5B</summary>
+
+### LongCat-AudioDiT2-NAR-3.5B
+
+**Description:** LongCat-AudioDiT2-NAR-3.5B is the non-autoregressive 3.5B release in Meituan LongCat's diffusion TTS family. The project introduces a block-autoregressive variant and a unified post-training framework for both autoregressive and non-autoregressive diffusion TTS, combining few-step distillation with reinforcement learning. This repository ships two variants: `nft/`, reward-fine-tuned with Negative-aware Fine-Tuning and 16 denoising steps with APG, and `dmdr/`, distilled to 2 steps for faster inference by combining Distribution Matching Distillation and NFT in one run. The authors report 7–20x inference speedups from distillation and find that reinforcing the teacher before distillation yields larger gains than reinforcement during student distillation. Voice cloning uses a bundled reference clip and transcript; output is mono at 24 kHz. Weights are MIT; bundled UMT5 components are Apache-2.0.
+
+**Release Date:** December 9, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | Chinese, English |
+| **Streaming** | ❌ |
+| **License** | ![MIT][license-mit] |
+| **Parameters** | 3.5B |
+| **Architecture** | non-autoregressive diffusion transformer |
+| **Variants** | nft with 16 denoising steps and APG; dmdr distilled to 2 steps |
+| **Post Training** | Negative-aware Fine-Tuning with speech rewards, Distribution Matching Distillation, and combined DMDR |
+| **Speed** | 7–20x faster inference from few-step distillation |
+| **Sample Rate** | 24 kHz mono output |
+| **Evaluation** | RTFx on Seed-ZH with one NVIDIA H800, LoRA adapters attached during evaluation |
+| **Finding** | reinforcing the teacher before distillation gives larger gains than reinforcement during student distillation; full pipeline needs no paired speech supervision |
+
+**Features:** Treating reinforcement learning and distillation as one post-training stage rather than separate pipelines is the contribution: DMDR keeps more of the teacher's quality while cutting denoising to two steps. The ablations also identify teacher quality as the bottleneck and show that improving the teacher first beats adding reinforcement to the student, which is a useful result for anyone distilling diffusion TTS.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-NAR-3.5B)
+[![GitHub][link-github]](https://github.com/meituan-longcat/LongCat-AudioDiT2)
+[![Successor][link-successor]](https://huggingface.co/meituan-longcat/LongCat-AudioDiT2-AR-2.5B)
+[![Predecessor][link-predecessor]](https://github.com/meituan-longcat/LongCat-AudioDiT)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:longcat-audiodit2-nar-3-5b.md -->
+<!-- MODEL:makoratts-18m-small.md -->
+<details id="makoratts-18m-small">
+<summary>MakoraTTS 18M Small</summary>
+
+### MakoraTTS 18M Small
+
+**Description:** MakoraTTS 18M Small is an English text-to-speech model from Izahat2 based on Kyutai's Pocket-TTS and adapted for English. It has 18.2M parameters, supports voice cloning from a reference WAV and streams chunk by chunk. Its tokenizer carries 33 inline tags — 21 emotions, 9 vocal events and 3 speaking styles — that prompt the model, though the authors note the audible result can vary. On an Intel Core i7-13650HX with four PyTorch threads, a 3.20-second sample generated in 0.427 seconds (RTF 0.134, about 7.5x real time). The repository includes the tokenizer, architecture config and an inference script for CPU and CUDA. The original Pocket-TTS license, CC BY 4.0, is retained.
+
+**Release Date:** December 7, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | English |
+| **Streaming** | ✅ |
+| **License** | ![CC BY 4.0][license-cc-by-4.0] |
+| **Parameters** | 18.2M |
+| **Inline Tags** | 33 — 21 emotions, 9 vocal events, 3 speaking styles |
+| **Base Model** | Kyutai Pocket-TTS, adapted for English |
+| **Speed** | 0.427 s for a 3.20 s sample on Intel Core i7-13650HX with 4 threads (RTF 0.134) |
+| **Runtimes** | CPU and CUDA via PyTorch |
+| **Default Voice** | shared Pocket-TTS voice, replaceable with `--voice-prompt` |
+| **Caveat** | tag prompts do not guarantee the intended audible emotion or event |
+
+**Features:** Pocket-TTS's compact streaming architecture is extended with a 33-tag English tokenizer, giving a small model explicit emotion, vocal-event and style controls without a separate conditioning network. At 18M parameters it remains CPU-friendly while exposing both cloning and streaming.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/Izahat2/MakoraTTS-18M-Small)
+[![Predecessor][link-predecessor]](https://huggingface.co/kyutai/pocket-tts)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:makoratts-18m-small.md -->
+<!-- MODEL:voxtream3.md -->
+<details id="voxtream3">
+<summary>VoXtream3</summary>
+
+### VoXtream3
+
+**Description:** VoXtream3 is a zero-shot, full-stream text-to-speech model from KTH that speaks 80 languages in the voice of a short prompt recorded in any language. Text goes in word by word and audio comes out frame by frame, with the first packet after 20 ms and more than 10x real-time generation on an RTX 3090. Duration distribution guidance lets the target speaking rate, in syllables per second, change mid-utterance. With GGUF q8_0 weights and llama.cpp, the same model streams in real time on a single CPU core. It handles up to five minutes of speech (LibriSpeech-Long WER below 2%) and code-switching within an utterance. Trained from scratch on Emilia, HiFiTTS-2 and a broad multilingual corpus, it reaches CER below 10% on all but one of the 72 FLEURS languages. Weights are CC BY-NC 4.0.
+
+**Release Date:** December 6, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | 80 |
+| **Streaming** | ✅ |
+| **License** | ![CC BY-NC 4.0][license-cc-by-nc-4.0] |
+| **Architecture** | full-stream transformer with duration distribution guidance, GGUF q8_0 + llama.cpp CPU path |
+| **Speaking Rate** | dynamic, in syllables per second, changeable mid-utterance |
+| **Cross Lingual** | a prompt in one language speaks any other; code-switching within an utterance |
+| **Speed** | more than 10x real time on RTX 3090; real time on one CPU core |
+| **Long Form** | up to 5 minutes; below 2% WER on LibriSpeech-Long |
+| **Multilingual Quality** | CER below 10% on 71 of 72 FLEURS languages |
+| **Training Data** | Emilia, HiFiTTS-2, Common Voice, Emilia other languages, CML-TTS, IndicVoices-R, Nord-Parl-TTS, WorldSpeech, EuroSpeech, KazakhTTS2, viVoice and others |
+| **Prompts** | herimor/voxtream3-prompts with one male and one female voice per language |
+
+**Features:** VoXtream3 combines four properties rarely found together: 80-language zero-shot cloning from any-language prompts, word-by-word streaming with a 20 ms first packet, a speaking-rate control signal that can move during generation, and a quantized CPU path that still streams in real time. Training from scratch across the FLEURS language set, with all but one language under 10% CER, makes the breadth more than a label.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/herimor/voxtream3)
+[![GitHub][link-github]](https://github.com/herimor/voxtream)
+[![arXiv][link-arxiv]](https://arxiv.org/abs/2612.07804)
+[![Demo][link-demo]](https://huggingface.co/spaces/herimor/voxtream3)
+[![Dataset][link-dataset]](https://huggingface.co/datasets/herimor/voxtream3-prompts)
+[![Benchmark][link-benchmark]](https://github.com/5uck1ess/tts-bench)
+[![Predecessor][link-predecessor]](https://huggingface.co/herimor/voxtream2)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:voxtream3.md -->
+<!-- MODEL:spero-1.md -->
+<details id="spero-1">
+<summary>Spero-1</summary>
+
+### Spero-1
+
+**Description:** Spero-1 is an open-weight English TTS release from PatientDesk AI / Spero Voice Lab, ranked #1 on Design Arena. The repository contains post-trained weights — about 462 MB of FP32 LoRA safetensors plus 2048-dimensional speaker tags — and the complete `spero_tts` inference stack: lossless BF16 Triton single-graph decoding, heterogeneous six-stream sampling, batched parallel D-sel defect gating with Whisper large-v3 and wav2vec2, zero-MOS physical prosody reranking, and about 150 ms causal streaming. It is built on Qwen3-TTS-12Hz-1.7B-Base at 12.5 Hz / 24 kHz, with a GRPO-trained male adapter (`spero-m1`) and a female voice (`spero-f1`), and supports zero-VRAM voice switching by pre-merging base, anchor and voice deltas into cached BF16 tensors. Post-training on 112 held-out prompts gives 2.18% WER and zero hard defects on the 24-prompt quality gate. Weights and inference code are Apache-2.0; training data and code are not released.
+
+**Release Date:** December 3, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | English |
+| **Streaming** | ✅ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Base Model** | Qwen/Qwen3-TTS-12Hz-1.7B-Base at 12.5 Hz and 24 kHz |
+| **Parameters** | 462 MB FP32 LoRA adapters plus 16.7 KB of 2048-d speaker tags |
+| **Architecture** | six-stream BF16 Triton single-graph decoding, in-batch text normalization, D-sel defect gating, zero-MOS prosody reranking |
+| **Voices** | spero-f1 and spero-m1 (rank-32 GRPO male adapter) |
+| **Speed** | 2.85–3.74x real time for full six-take decoding; 152 ms streaming TTFA; 21 s cold load |
+| **Quality Gate** | 0/24 hard defects, 2.18% WER, 0.9346 prosody, 2.42x faster with reranking |
+| **Hardware** | 24 GB+ VRAM for the default quality mode |
+| **Sample Rates** | 24 kHz native, plus 16 kHz / 8 kHz PCM16 and G.711 mu-law for telephony |
+| **Voice Switching** | zero-VRAM in-place BF16 tensor copy to fixed GPU addresses |
+
+**Features:** Spero-1 treats synthesis as a selection problem: generate six takes, gate them in parallel with Whisper and wav2vec2 detectors, rerank with a physical-prosody score, and serve the whole pipeline as one Triton graph. The zero-VRAM voice switch is a practical serving trick — merged tensors are cached in CPU RAM and copied into fixed GPU addresses so CUDA graphs do not break when changing voices.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/cloud0day3/spero-1)
+[![GitHub][link-github]](https://github.com/0daycloud/spero-1)
+[![Website][link-website]](https://spero.audio)
+[![Paper][link-paper]](https://huggingface.co/papers/2612.08475)
+[![Predecessor][link-predecessor]](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-Base)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:spero-1.md -->
+<!-- MODEL:tontaube-v1-1-turbo.md -->
+<details id="tontaube-v1-1-turbo">
+<summary>TontaubeV1.1 Turbo</summary>
+
+### TontaubeV1.1 Turbo
+
+**Description:** TontaubeV1.1 Turbo is the low-latency streaming model of the TontaubeV1.1 family. It keeps the family's prosody, voice cloning and five style sliders but replaces the decoder path with the VibeVoice-1.5B acoustic decoder, so audio leaves the server in short steps rather than whole segments. On an RTX 5090 the first audio arrives in 25 ms with `start_mode=fast` (40 ms with the default `natural`) and a stream runs at about 22x real time. A desktop AMD Ryzen 7 5800X runs about 0.8–1x real time without a GPU, using a CPU engine that needs no PyTorch. The GPU path works from 4 GB cards upward, choosing bf16 or quantized adapters by GPU tier. Weights use the Tontaube Community Model License 1.0; VibeVoice and DualCodec components keep their own MIT terms.
+
+**Release Date:** November 30, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | English, German, Spanish, French, Italian, Dutch, Portuguese |
+| **Streaming** | ✅ |
+| **License** | ![Other][license-other] |
+| **Architecture** | TontaubeV1.1 predictors with VibeVoice-1.5B acoustic decoder and DualCodec codebooks |
+| **Speed** | about 22x real time on RTX 5090; roughly real time on an 8-core Ryzen 7 5800X |
+| **Gpu Tiers** | bf16 adapter for GPUs of 11.5 GiB or more; quantized layers for cards down to 4 GB |
+| **Cpu Engine** | x86-64 with AVX2, FMA and F16C; no GPU and no PyTorch; 1.5 GB `cpu/` folder |
+| **Sampling** | 24-step default sampler, 16 steps under the GPU serving profile |
+| **Deployment** | Tontaube inference server with `/stream` endpoint returning raw 16-bit PCM |
+| **Third Party** | VibeVoice-1.5B and DualCodec under MIT; CB0 derived from Qwen3-1.7B under Apache-2.0 |
+
+**Features:** Turbo keeps the quality-oriented predictors of TontaubeV1.1 but swaps in a streaming acoustic decoder so audio can be emitted in short steps instead of segment by segment — the measured consequence is 25 ms to first audio on an RTX 5090. Publishing both a bf16 and a quantized GPU profile plus a no-PyTorch x86 CPU engine makes the same model deployable from 4 GB GPUs down to desktop CPUs.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/TontaubeAI/TontaubeV1.1-Turbo)
+[![GitHub][link-github]](https://github.com/craitech/tontaube)
+[![Benchmark][link-benchmark]](https://github.com/craitech/tontaube/blob/v1.4.1/BENCHMARKS.md)
+[![Predecessor][link-predecessor]](https://huggingface.co/TontaubeAI/TontaubeV1.1)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:tontaube-v1-1-turbo.md -->
+<!-- MODEL:quack-tts.md -->
+<details id="quack-tts">
+<summary>Quack TTS</summary>
+
+### Quack TTS
+
+**Description:** Quack TTS is a small English text-to-speech model from Duckwork AI that runs on a laptop CPU. Its 35.5M parameters include the whole path: a 16.4M acoustic model in the style of Matcha-TTS with a duration predictor and a 10-step flow-matching decoder, a 5.6M grapheme-to-phoneme model for unseen words, and the 13.5M Vocos vocoder at 24 kHz. Weights ship as int8, about 39 MB total. Two voices, Brook and Harbor, are each mixes of two LibriTTS-R readers and imitate no real person; both were chosen by UTMOS from 2,315 training readers and checked in a blind listening test. On an Apple M4 one CPU thread generates speech at 13x real time; the MLX build does a typical sentence in about 0.1 s on GPU, and the ONNX Web build reaches about 5x real time in the browser. Trained from scratch on openly licensed audiobook speech. Apache-2.0.
+
+**Release Date:** November 28, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | English |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | 35.5M total (16.4M acoustic, 5.6M G2P, 13.5M Vocos) |
+| **Voices** | Brook and Harbor, synthetic mixes that imitate no real person |
+| **Model Size** | about 39 MB in int8 |
+| **Architecture** | rule-based text normalizer, G2P, Matcha-TTS-style duration predictor and 10-step flow-matching decoder, Vocos 24 kHz vocoder |
+| **Speed** | 13x real time on one Apple M4 CPU thread; about 0.1 s per sentence with MLX on M4 GPU; about 5x real time in browser ONNX |
+| **Evaluation** | Whisper WER on 500 held-out LibriTTS-R test-clean sentences and Gradium TTS hard cases |
+| **Training Data** | openly licensed audiobook speech, from scratch |
+| **Runtimes** | Python/PyTorch, MLX Swift, ONNX Runtime Web with matching int8 weights |
+
+**Features:** Counting every component makes the 35.5M number comparable rather than flattering, and the int8 ONNX weights produce the same durations and mel spectrograms within tight rounding error across Python, browser and MLX runtimes. The two voices are deliberately synthetic mixes of training readers, which avoids presenting a cloned individual as a licensed product voice.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/duckwork-ai/quack-tts)
+[![GitHub][link-github]](https://github.com/duckwork-ai/quack-tts)
+[![Website][link-website]](https://huggingface.co/spaces/duckwork-ai/quack-tts)
+[![Dataset][link-dataset]](https://huggingface.co/datasets/mythicinfinity/libritts_r)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:quack-tts.md -->
+<!-- MODEL:velvetvoice.md -->
+<details id="velvetvoice">
+<summary>VelvetVoice</summary>
+
+### VelvetVoice
+
+**Description:** VelvetVoice is a compact text-to-speech model built on a one-step flow-matching architecture. It supports zero-shot voice cloning, preset characters and text-prompted voice generation — emotion, pitch, timbre and speed can be requested in the prompt — along with low-latency streaming and complex text normalization. The authors report 60x–600x real time on GPU and 2x–20x on CPU, with memory use from about 250 MB to under 2 GB. It builds on the MNN-Pocket-0.3B small language model and a Granite retrieval component for text handling. Model weights are CC BY 4.0 and the code is Apache-2.0, permitting research, personal and commercial use with attribution.
+
+**Release Date:** November 28, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | English |
+| **Streaming** | ✅ |
+| **License** | ![CC BY 4.0][license-cc-by-4.0] |
+| **Architecture** | one-step flow matching |
+| **Text Prompted Voice** | yes (emotion, pitch, timbre, speed) |
+| **Preset Characters** | yes |
+| **Text Normalization** | yes (complex forms) |
+| **Speed** | 60x–600x real time on GPU, 2x–20x on CPU |
+| **Memory** | about 250 MB to under 2 GB RAM |
+| **Base Model** | taobao-mnn/MNN-Pocket-0.3B |
+
+**Features:** A single flow-matching step is the core efficiency claim: the model avoids the iterative decoding that usually makes flow-based TTS expensive, while retaining prompt-controlled emotion, pitch, timbre and speed and a zero-shot cloning path. Packaging that in a few hundred megabytes with streaming output makes it a practical browser/edge option rather than only a server model.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/YatharthS/VelvetVoice)
+[![GitHub][link-github]](https://github.com/ysharma3501/VelvetVoice)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:velvetvoice.md -->
+<!-- MODEL:tiny-voca-english.md -->
+<details id="tiny-voca-english">
+<summary>tiny-voca-english</summary>
+
+### tiny-voca-english
+
+**Description:** tiny-voca-english is a 4.54M-parameter English text-to-speech model from oddadmix with eight voices spanning four speaking styles. It uses the original tiny-voca architecture, training code and dizione phonemizer by Muhammed Nazeem, but no tiny-voca weights were reused: it was trained from scratch on 61,989 clips (171 hours) synthesized with eight synthetic voices. The full pipeline ships in the release — text normalization, phonemization, duration/pitch/voicing/energy prediction and a generator that turns text into 24 kHz audio — and runs at about 322x real time on four CPU threads with ONNX Runtime. The authors report a local, non-official recomputation of the Open TTS Leaderboard protocol where the best voice ranks among the top English models by mean WER. Apache-2.0.
+
+**Release Date:** November 27, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | English |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | 4.54M |
+| **Voices** | 8, in four Pair/Style combinations |
+| **Architecture** | tiny-voca — dizione phonemizer, duration/pitch/voicing/energy prediction, full generator |
+| **Sample Rate** | 24 kHz output |
+| **Speed** | about 322x real time on four CPU threads |
+| **Training** | 200k steps on one GPU; 61,989 clips / 171 h in eight synthetic voices, from scratch, no pretrained weights |
+| **Evaluation** | local recomputation of the Open TTS Leaderboard protocol (Qwen3-ASR-1.7B transcripts, pooled WER, UTMOS22), explicitly not an official leaderboard entry |
+| **Limitations** | the promo female voice `pf4` scores lower on naturalness (UTMOS about 3.8) than the other voices (4.2–4.5) |
+
+**Features:** A complete 4.54M-parameter TTS stack — normalization through waveform — that beats real time by two orders of magnitude on a CPU, with all eight voices trained from scratch rather than distilled from a larger model. The card also separates its own WER measurements from official leaderboard results instead of presenting a local recomputation as a ranking.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/oddadmix/tiny-voca-english)
+[![GitHub][link-github]](https://github.com/n4ze3m/tiny-voca)
+[![Benchmark][link-benchmark]](https://huggingface.co/spaces/hf-audio/open_tts_leaderboard)
+[![Predecessor][link-predecessor]](https://huggingface.co/n4ze3m/tiny-voca)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:tiny-voca-english.md -->
+<!-- MODEL:tiny-vanya.md -->
+<details id="tiny-vanya">
+<summary>Tiny Vanya</summary>
+
+### Tiny Vanya
+
+**Description:** Tiny Vanya (Малёк Ванёк) is a small Russian text-to-speech model from Region23 with two fixed voices, male M1 and female F1. It also reads English sentences and English words inside Russian text. The model runs offline on a laptop CPU, on a server without a GPU, and on iPhone or Mac through Core ML, where it is split into a durations package and a speech package because the number of audio frames depends on predicted durations. It started from the tiny-voca recipe but was trained from scratch with no pretrained weights: Qwen3-TTS 1.7B Base recorded about 72 hours of Russian speech in two voices plus 15 hours of English and mixed sentences, and every clip was checked by Whisper. The first tiny-voca-style version sounded robotic in Russian, so training was changed to show the model real pitch and harmonic locations. Code is Apache-2.0; weights and the stress dictionary are OpenRAIL, which allows commercial use subject to use restrictions.
+
+**Release Date:** November 26, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | Russian, English words and sentences |
+| **Streaming** | ❌ |
+| **License** | ![OpenRAIL-M][license-openrail-m] |
+| **Voices** | M1 male and F1 female |
+| **Architecture** | tiny-voca-style acoustic model plus separate vocoder, with explicit pitch and harmonic conditioning |
+| **Training Data** | about 72 h of Russian in two voices plus 15 h of English and mixed sentences, recorded by Qwen3-TTS 1.7B Base and checked with Whisper |
+| **Text Front End** | eSpeak NG for Russian with RUAccent stress and ё dictionaries; dizione with tiny-voca-english fixes for English |
+| **Runtimes** | ONNX, Core ML and PyTorch; one call speaks at most 32 s with automatic splitting for longer text |
+| **Version** | v0.4 released November 28, 2026; v0.4.11 fixed pitch shifting and voice defaults |
+| **Limitations** | only two fixed voices; no voice cloning |
+| **Packaging Note** | the Protect AI scanner flag on `code/*.whl` is a documented false positive; the wheel is a zip of Python sources, not a TorchScript model |
+
+**Features:** The Russian-quality fix is the interesting part: rather than changing the model family, training was conditioned on real pitch and harmonic positions, which the authors say removed the robotic quality of the straight tiny-voca recipe. Combined with an English front end inherited from tiny-voca-english and Core ML packaging designed around duration-dependent frame counts, the result is a genuinely offline Russian/English voice on Apple devices.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/region23/tiny-vanya)
+[![GitHub][link-github]](https://github.com/region23/tiny_vanya)
+[![Predecessor][link-predecessor]](https://github.com/n4ze3m/tiny-voca)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:tiny-vanya.md -->
+<!-- MODEL:tontaube-v1-1-flash.md -->
+<details id="tontaube-v1-1-flash">
+<summary>TontaubeV1.1 Flash</summary>
+
+### TontaubeV1.1 Flash
+
+**Description:** TontaubeV1.1 Flash is the fast, single-voice build of the Tontaube family. It streams speech in 133 ms frames with the first audio after about 10 ms on an NVIDIA GPU, where one stream runs at roughly 25–30x real time and an RTX 3090 serves over 100x combined across many streams. On CPU it still reaches about 2–4x real time on Linux, Windows and macOS, and it can run inside Chrome on the user's machine. The model uses a single-voice encoder that maps that voice's VibeVoice latents into 16 values per frame at 7.5 Hz, a Qwen3-0.6B backbone that reads text character by character, and a codec decoder that expands the values back to audio. A pitch-jump detector listens during streaming to catch artifacts without adding latency. Unlike the other TontaubeV1.1 weights, Flash is released under Apache-2.0.
+
+**Release Date:** November 25, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | English |
+| **Streaming** | ✅ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Architecture** | single-voice VibeVoice-latent encoder at 7.5 Hz and 16 values per frame, Qwen3-0.6B-Base character-level backbone, codec decoder |
+| **Speed** | 25–30x real time on GPU; over 100x combined on an RTX 3090; 2–4x on CPU |
+| **Quality Control** | zero-latency pitch-jump detector during streaming |
+| **Sample Rate** | 48 kHz |
+| **Runtimes** | NVIDIA GPU, CPU (Linux, Windows, macOS), in-browser on Chrome |
+| **Deployment** | Python streaming API or `tontaube serve --model flash` |
+
+**Features:** Flash gives up multilingual voice cloning in exchange for a radically small token representation — 16 values per 133 ms frame — and an Apache-2.0 license, then spends that budget on latency: about 10 ms to first audio, streaming from the first frame, and CPU/in-browser execution. The in-stream pitch-jump detector addresses a common failure mode of highly compressed acoustic latents without adding delay.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/TontaubeAI/TontaubeV1.1-Flash)
+[![GitHub][link-github]](https://github.com/craitech/tontaube)
+[![Predecessor][link-predecessor]](https://huggingface.co/TontaubeAI/TontaubeV1.1)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:tontaube-v1-1-flash.md -->
+<!-- MODEL:libra-tts.md -->
+<details id="libra-tts">
+<summary>Libra-TTS</summary>
+
+### Libra-TTS
+
+**Description:** Libra-TTS is a 0.3B-parameter multilingual text-to-speech model from Ekam, distilled from a fine-tuned Qwen3-TTS-12Hz-1.7B-CustomVoice teacher. A 14-layer low-rank talker and a five-layer residual-code predictor are built from the teacher's own weights through SVD, then trained on over 9,000 hours of teacher speech and finished with online GRPO on the model's own readings in all 16 languages. The result has eight voices, 12 speaking styles, sentence-by-sentence language detection and code-switching, and a 24 kHz output through the shared Qwen3-TTS codec decoder. The authors report 1.64% English WER — below Magpie-357M, Kokoro-82M and both Qwen3-TTS sizes — and a 1.77% ten-language average, beating the 1.7B and 0.6B teachers at a sixth and a third of the size. It runs through MLX on Apple silicon, PyTorch with CUDA graphs on NVIDIA GPUs, and ONNX Runtime on any CPU. Apache-2.0.
+
+**Release Date:** November 19, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | 307M talker plus 114M Qwen3-TTS codec decoder |
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | 16 (English, Chinese, Japanese, Korean, German, French, Spanish, Italian, Portuguese, Russian, Arabic, Hindi, Punjabi, Bengali, Urdu, Indonesian) |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Voices** | 8 |
+| **Speaking Styles** | 12 |
+| **Architecture** | 14-layer low-rank talker + 5-layer residual-code predictor built by SVD from the teacher, Qwen3-TTS 12 Hz codec decoder |
+| **Training** | over 9,000 hours of teacher speech, then online GRPO in all 16 languages |
+| **Language Handling** | detects language sentence by sentence; one text can mix languages |
+| **English Wer** | 1.64% |
+| **Ten Language Average Wer** | 1.77% versus 2.75% for Qwen3-TTS 1.7B and 2.62% for 0.6B |
+| **Speed** | 7.7x real time per sentence on MacBook Pro, 8.7x on RTX 3090; 44x/72x on long text; 2.4x on CPU with ONNX |
+| **Runtimes** | MLX, PyTorch with CUDA graphs, ONNX Runtime |
+| **Sample Rate** | 24 kHz output |
+
+**Features:** SVD decomposition of the teacher's own weights gives a compact student without designing a new architecture from scratch, and the final GRPO round is run on the student's own speech across all 16 languages, cutting the ten-language average error from 1.93% to 1.77%. The result expands Qwen3-TTS's ten-language coverage to 16 while staying below the teacher's error rates at a fraction of the size, and the three runtimes make the small model genuinely portable.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/Ekam/Libra-TTS)
+[![Demo][link-demo]](https://huggingface.co/spaces/Ekam/Libra-TTS)
+[![Predecessor][link-predecessor]](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-CustomVoice)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:libra-tts.md -->
+<!-- MODEL:tontaube-v1-1.md -->
+<details id="tontaube-v1-1">
+<summary>TontaubeV1.1</summary>
+
+### TontaubeV1.1
+
+**Description:** TontaubeV1.1 is a multilingual text-to-speech model from Craitech built around four causal codebook predictors: CB0 generates semantic audio and duration from text, while progressively smaller CB1–CB3 models add acoustic detail. The trunks are derived from Qwen3-1.7B (CB0) and Qwen3-0.6B (CB1–CB3), with the language-model output head replaced by a two-layer audio-token head; the four streams are decoded with DualCodec. Text uses character-level tokenization with compact BPE-encoded language and style controls, and five public style sliders are exposed. English and German are the primary languages, with Spanish, French, Italian, Dutch and Portuguese included but not comparatively evaluated. The release supports zero-shot cloning from 5–60 s of clean speech, WAV generation and low-latency MP3/Opus streaming, and runs on small GPUs and CPUs. Weights use the Tontaube Community Model License 1.0, which is not an open-source license.
+
+**Release Date:** November 10, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | English, German, Spanish, French, Italian, Dutch, Portuguese |
+| **Streaming** | ✅ |
+| **License** | ![Other][license-other] |
+| **Architecture** | four cascaded causal codebook predictors — CB0 from Qwen3-1.7B, CB1–CB3 from Qwen3-0.6B — with DualCodec decoding |
+| **Style Control** | five sliders via BPE-encoded tags |
+| **Download Size** | about 6.4 GB |
+| **Voice Cloning Reference** | 5–60 seconds of speech with matching transcript |
+| **Decoding** | DualCodec; optional small VibeVoice adapter refines acoustic latents; recognizer on CB0 output improves correctness |
+| **Inference** | vLLM backend on NVIDIA GPUs, or CPU through the inference server |
+| **Quantization** | users can build their own int8 builds with `tontaube quantize` |
+| **Limitations** | no comparative quality claims for the five secondary languages; license restricts use |
+
+**Features:** Rather than one large token predictor, TontaubeV1.1 uses a cascade of four progressively smaller Qwen3-derived predictors, each replacing the LM head with a shallow audio-token head — semantic content and duration come first, acoustic detail is added in three cheaper passes. Character-level text and BPE-encoded style/language tags keep the controls compact, and the design yields a 6.4 GB release that still supports long-form generation, cloning and streaming on modest hardware.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/TontaubeAI/TontaubeV1.1)
+[![GitHub][link-github]](https://github.com/craitech/tontaube)
+[![Successor][link-successor]](https://huggingface.co/TontaubeAI/TontaubeV1.1-Turbo)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:tontaube-v1-1.md -->
+<!-- MODEL:voxmel.md -->
+<details id="voxmel">
+<summary>VoxMel</summary>
+
+### VoxMel
+
+**Description:** VoxMel is an open-weight zero-shot TTS model from VoxDance Lab that removes the learned acoustic tokenizer from autoregressive speech synthesis. Instead of predicting VAE latents or discrete codes, it applies a fixed, exactly invertible two-axis Haar transform to the mel spectrogram: a decoder-only Transformer with a flow-matching head generates the coarse frames one at a time, and two non-autoregressive tiers restore the temporal and frequency residuals without feeding them back into the autoregressive history. A frozen Vocos vocoder renders the reconstructed mel into 24 kHz audio. Released in 0.6B and 0.3B checkpoints for English and Mandarin, with a short reference recording and its exact transcript used for voice cloning. Code and weights are Apache-2.0.
+
+**Release Date:** November 10, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | 0.6B and 0.3B checkpoints |
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | English, Mandarin |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Architecture** | decoder-only Transformer + flow-matching head, fixed two-axis Haar wavelet decomposition, two non-autoregressive residual tiers |
+| **Acoustic Target** | Coarse-Mel with temporal and frequency residuals; no learned tokenizer |
+| **Vocoder** | frozen Vocos at 24 kHz |
+| **Text Frontend** | Qwen2.5 tokenizer |
+| **Training Data** | 100K hours of Emilia |
+| **Results** | 1.51% WER / 0.738 SIM test-en and 1.29% CER / 0.755 SIM test-zh for the supervised model; GRPO improves to 1.15% WER / 0.753 SIM and 1.17% CER / 0.776 SIM |
+| **Distilled Variants** | two-step and four-step flow-head students |
+| **Inference** | 32 solver steps with guidance (3.5, 3.0) in the demo comparison |
+| **Scope** | short-form English and Mandarin; long-form and multi-speaker dialogue listed as future work |
+
+**Features:** The novelty is making mel spectrograms — a training-free, information-rich target — usable as the acoustic target for autoregressive TTS. A fixed invertible Haar transform splits the mel into coarse content plus temporal and frequency residuals; only the coarse frames enter the autoregressive history, while the residuals are recovered in parallel passes. That removes the learned compression encoder that caps fidelity in VAE-based systems while keeping next-frame prediction stable. GRPO post-training and flow-head distillation to two and four steps show the coarse-frame formulation also supports standard reinforcement learning and inference acceleration.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/VoxDance-Lab/VoxMel-0.6B)
+[![GitHub][link-github]](https://github.com/VoxDance-Lab/VoxMel)
+[![arXiv][link-arxiv]](https://arxiv.org/abs/2611.20254)
+[![Demo][link-demo]](https://voxdance.github.io/voxmel-demo/)
+[![Collection][link-collection]](https://huggingface.co/VoxDance-Lab)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:voxmel.md -->
+<!-- MODEL:paradee-8m-v1-3.md -->
+<details id="paradee-8m-v1-3">
+<summary>Paradee-8M v1.3</summary>
+
+### Paradee-8M v1.3
+
+**Description:** Paradee-8M v1.3 is a small multilingual TTS model distilled from Kokoro-82M. At 7.88M parameters with eight voices in four languages — English, Hindi, French and Spanish — the authors describe it as the smallest single TTS model that speaks more than one language, about six times smaller than the next candidate, M5-TTS at 50M. The voice selects the language and each sentence is spoken in one language. v1.3 keeps a single 8.5 MB int8 ONNX file and roughly 62x real time on one CPU thread. It splits the model into a 4.23M text side that learns the teacher's durations, pitch, loudness and feature encodings and a 3.65M decoder trained adversarially to turn those into audio; the halves are joined without further training. Apache-2.0, matching Kokoro.
+
+**Release Date:** November 6, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | English, Hindi, French, Spanish |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | 7.88M (4.23M text side + 3.65M decoder) |
+| **Voices** | 8, each fixing the language |
+| **Model Size** | 8.5 MB int8 ONNX file |
+| **Speed** | about 62x real time on one CPU thread |
+| **Architecture** | two-stage distillation of Kokoro-82M — duration/pitch/loudness/feature prediction then adversarial decoder, joined without further training |
+| **Training** | started from v1.2 and trained further on one cloud GPU; Hindi and Spanish voices weighted three times in the last round |
+| **Evaluation** | 200 held-out sentences per voice for WER/CER/UTMOS/NISQA; v1.2 speed within 2% of v1.3 |
+| **Limitation** | sentences mixing languages are read with one language's phonemes |
+
+**Features:** Splitting distillation into a text side and an adversarial decoder, then joining them without further training, lets an 8M model cover four languages from a vocabulary it inherited rather than adding new components. Packaging all eight voices into one 8.5 MB int8 ONNX graph keeps the multilingual claim compatible with genuinely tiny on-device deployment.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.3)
+[![GitHub][link-github]](https://github.com/sahilmahendrakar/paradee)
+[![Paper][link-paper]](https://huggingface.co/papers/2610.06817)
+[![Benchmark][link-benchmark]](https://huggingface.co/spaces/hf-audio/open_tts_leaderboard)
+[![Predecessor][link-predecessor]](https://huggingface.co/sahilmahendrakar/Paradee-8M-v1.2)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:paradee-8m-v1-3.md -->
+<!-- MODEL:pivo-1-4m.md -->
+<details id="pivo-1-4m">
+<summary>PiVo-1.4M</summary>
+
+### PiVo-1.4M
+
+**Description:** PiVo is an experiment in how few parameters a voice needs: 1,401,562 learned parameters including the vocoder, split into a 584,965-parameter acoustic model and an 816,597-parameter neural vocoder. It is an English TTS model with two fixed voices that runs locally on a CPU with NumPy and ONNX Runtime — no PyTorch, teacher model, speaker encoder or network connection at inference. The acoustic model predicts vocoder features phone by phone with durations and 40-sample subframes; training discriminators are not part of the release. The voices were recorded with a Qwen3-TTS Base teacher through VoiceDesign, giving about 12.29 hours of audio (10.77 hours after silence trimming) split into 8,362 training, 114 validation and 152 test utterances. The authors stress these recordings are not a general English benchmark. Code and acoustic weights are Apache-2.0.
+
+**Release Date:** November 1, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | English |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | 1,401,562 total (584,965 acoustic + 816,597 vocoder) |
+| **Sample Rate** | 16,000 Hz mono float32 PCM output |
+| **Architecture** | small convolutional acoustic model with phone durations and 40-sample subframes plus a neural vocoder |
+| **Runtime** | NumPy and ONNX Runtime on CPU; no PyTorch, teacher, speaker encoder or network at inference |
+| **Input Limit** | 2,000 characters and 512 frontend tokens by default |
+| **Text Handling** | short all-caps words such as CPU are spelled out letter by letter |
+| **Training Data** | about 12.29 hours (10.77 h trimmed) of Qwen3-TTS Base VoiceDesign speech in two voices |
+| **Quantization** | ONNX graphs match the PyTorch model closely; quantized versions not tested |
+
+**Features:** Counting the vocoder in the parameter budget makes the 1.4M figure an honest end-to-end number rather than an acoustic-model-only claim. With all inference in NumPy and ONNX Runtime on a CPU, and no teacher or speaker encoder at runtime, PiVo is a useful lower bound for what a fully local English voice requires.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/empero-ai/PiVo-1.4M)
+[![Benchmark][link-benchmark]](https://huggingface.co/spaces/hf-audio/open_tts_leaderboard)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:pivo-1-4m.md -->
 <!-- MODEL:iroha-tts-v1.md -->
 <details id="iroha-tts-v1">
 <summary>Iroha-TTS-V1</summary>
@@ -351,6 +936,8 @@ speech or audio models, and the attribution notice is mandatory.
 [![arXiv][link-arxiv]](https://arxiv.org/abs/2610.18010)
 [![Website][link-website]](https://fish.audio)
 [![Demo][link-demo]](https://speech.fish.audio/)
+[![Benchmark][link-benchmark]](https://github.com/5uck1ess/tts-bench)
+[![Benchmark][link-benchmark]](https://huggingface.co/spaces/hf-audio/open_tts_leaderboard)
 [![Predecessor][link-predecessor]](https://huggingface.co/fishaudio/s2-pro)
 
 
@@ -387,6 +974,46 @@ speech or audio models, and the attribution notice is mandatory.
 <p align="center">· · · · · · · · · · · · · ·</p>
 </details>
 <!-- /MODEL:drama-3.md -->
+<!-- MODEL:reverb-tts.md -->
+<details id="reverb-tts">
+<summary>Reverb-TTS</summary>
+
+### Reverb-TTS
+
+**Description:** Reverb is a 297M-parameter text-to-speech model from Software Mansion designed for high-quality zero-shot voice cloning: a few seconds of a person's speech plus its transcript is enough to speak any text in that voice, carrying timbre, prosody and emotion. It starts from OmniVoice, a 0.6B masked-diffusion model over audio-codec tokens, then prunes the text vocabulary from 151,676 to 62,035 tokens and KV groups from 8 to 6, retrains in seven languages and applies several rounds of iterative DPO with a judge fitted to human preferences. The result is less than half the size of its base. On the Open TTS Leaderboard snapshot of 21 November 2026 (v1.7.1) it ranks #1 of 11 models with full language coverage and is the fastest in the set, with English cloning WER of 0.78. Speed reaches 232.3x real time on an H200 at batch 32. Code is Apache-2.0 and weights are CC BY-NC 4.0.
+
+**Release Date:** October 1, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | 7 (English, German, French, Spanish, Italian, Polish, Portuguese) |
+| **Streaming** | ❌ |
+| **License** | ![CC BY-NC 4.0][license-cc-by-nc-4.0] |
+| **Parameters** | 297M |
+| **Architecture** | pruned and distilled OmniVoice masked-diffusion codec-token TTS with iterative DPO post-training |
+| **Speed** | 232.3x real time on H200 and 164.9x on RTX 5090 at batch 32; over 20x on Apple M4 Pro; 21.6x on iPhone 17 with ExecuTorch MLX plus Core ML codec |
+| **Open Tts Leaderboard** | #1 of 11 models with full coverage, RTFx #1, #2 English UTMOS; English cloning WER 0.78 |
+| **On Device** | int8 and int4 weights plus ExecuTorch programs for Apple GPU (MLX), Android Vulkan and WebGPU via ruNNtime |
+| **Voices** | 16 preset voices as ready-encoded codec codes |
+| **Codec Tokenizer** | Higgs Audio v2 tokenizer from eustlb |
+| **Limitations** | only its seven languages; unpredictable output on other languages or scripts |
+
+**Features:** The gain comes from a concrete recipe rather than a new architecture: aggressively prune OmniVoice's text vocabulary and KV groups, retrain in seven languages, then align with human preference through iterative DPO. The 297M model beats its 613M/810M base on the Open TTS Leaderboard while being the fastest model in the comparison, and int8/int4 plus ExecuTorch programs make that quality available on phones and in browsers.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/software-mansion/Reverb-TTS)
+[![GitHub][link-github]](https://github.com/software-mansion-labs/Reverb-TTS)
+[![Demo][link-demo]](https://huggingface.co/spaces/software-mansion/Reverb-TTS)
+[![Benchmark][link-benchmark]](https://huggingface.co/spaces/hf-audio/open_tts_leaderboard)
+[![Website][link-website]](https://docs.swmansion.com/runntime/zoo/text-to-speech/)
+[![Predecessor][link-predecessor]](https://huggingface.co/k2-fsa/OmniVoice)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:reverb-tts.md -->
 <!-- MODEL:resona.md -->
 <details id="resona">
 <summary>Resona</summary>
@@ -448,6 +1075,43 @@ CPU. Treat the engineering and the licensing as the substance, and the
 <p align="center">· · · · · · · · · · · · · ·</p>
 </details>
 <!-- /MODEL:resona.md -->
+<!-- MODEL:kova-tts-1.md -->
+<details id="kova-tts-1">
+<summary>Kova TTS 1</summary>
+
+### Kova TTS 1
+
+**Description:** Kova TTS 1 is an English text-to-speech model built by Kova AI specifically for audiobook narration — warm, natural and listenable for hours at a time. The company began as an audiobook app serving 10,000 readers and found no existing model fit its cost, voice quality and long-form needs, so it trained its own on Llama 3.2 1B. The Llama backbone predicts discrete audio tokens at 80 tokens per second and a neural codec decodes them to 48 kHz mono audio; a separate 13.7M CTC aligner provides word timestamps for cloning from reference audio plus its transcript. Generation streams from about 190 ms warm TTFA on an RTX 5090 and under 100 ms in the optimized H100 serving system, with local support for CUDA, Apple silicon through MLX, and CPU. The licensed voice-actor voices used by the commercial app are not included. Weights use the Research and Non-Commercial Model License.
+
+**Release Date:** September 23, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | English |
+| **Streaming** | ✅ |
+| **License** | ![Research Only][license-research-only] |
+| **Architecture** | Llama 3.2 1B predicting 80 tokens/s discrete audio, neural codec decoder at 48 kHz |
+| **Aligner** | 13.7M-parameter CTC model for word timestamps, used by cloning and timestamps |
+| **Time To First Audio** | about 190 ms warm on RTX 5090, under 100 ms on optimized H100 serving |
+| **Sample Rate** | 48 kHz mono output |
+| **Runtimes** | CUDA, Apple silicon via MLX, CPU |
+| **Intended Use** | long-form narration; other languages are not supported by this release |
+| **Limitations** | cloning depends on reference-audio quality and an accurate transcript |
+
+**Features:** Kova is optimized for one use case rather than general TTS: audiobook-length narration. The design pairs a small Llama 3.2 1B token predictor with an 80-token/s codec and a dedicated 13.7M aligner, which makes transcript-anchored cloning and word timestamps possible without a large speaker encoder. Publishing the local runtime alongside a research/non-commercial license makes the engineering reproducible while keeping the app's licensed actor voices out of the release.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/kova-ai/kova-tts-1)
+[![GitHub][link-github]](https://github.com/evalabs-ai/kova-tts)
+[![Website][link-website]](https://kova.ai/)
+[![Demo][link-demo]](https://apps.apple.com/us/app/kova-ai-audio-series/id6744546041)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:kova-tts-1.md -->
 <!-- MODEL:auk.md -->
 <details id="auk">
 <summary>AuK</summary>
@@ -484,6 +1148,7 @@ CPU. Treat the engineering and the licensing as the substance, and the
 | Tool | Type | Link |
 |------|------|------|
 | ComfyUI-AuK | ComfyUI node | [ComfyUI-AuK](https://github.com/Saganaki22/ComfyUI-AuK) |
+| AuK French LoRA | French-adaptation LoRA, 41.3M trainable parameters | [AuK French LoRA](https://huggingface.co/Iceky/AuK-French-LoRA) |
 
 
 <p align="center">· · · · · · · · · · · · · ·</p>
@@ -1392,6 +2057,40 @@ dead-end fixed-voice release.
 <p align="center">· · · · · · · · · · · · · ·</p>
 </details>
 <!-- /MODEL:inflect-nano-v2.md -->
+<!-- MODEL:bluemagpie-tts.md -->
+<details id="bluemagpie-tts">
+<summary>BlueMagpie-TTS</summary>
+
+### BlueMagpie-TTS
+
+**Description:** BlueMagpie-TTS V1 is an open Mandarin and mixed Mandarin/English text-to-speech checkpoint from OpenFormosa. This Hub repository is the selected "two-mode recovery" release: files that regressed the production speaker-reference path on experimental branches were not promoted. The two supported modes are centroid-only conditioning and speaker-reference-audio-only conditioning, with reference audio window-averaged into a speaker embedding. Generation uses 10 inference timesteps and a punctuation-aware stop schedule that lowers the threshold from 0.50 after 75% of the estimated duration and accepts one stop hit; output is capped at the native-rate estimate plus one latent step. The hosted Space keeps Speaker A as default and loads a 192-dimensional L2-normalized Speaker B embedding from `checkpoints/speaker_b_embedding.pt`. Model files, code and config are Apache-2.0, but the bundled speaker vectors are research-use only and are excluded from that license.
+
+**Release Date:** June 22, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | Mandarin, English code-switching |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Conditioning Modes** | centroid-only, speaker-reference-audio-only |
+| **Inference Timesteps** | 10 |
+| **Speaker Embedding** | 192-dim L2-normalized; 3 s window with 1.5 s hop from reference audio |
+| **Stop Schedule** | 0.50 threshold, lowered after 75% of estimated duration to 0.05 at 95%, one stop hit accepted |
+| **Hosted Profile** | Speaker A default; Speaker B embedding with `generation_seed=56789` and `speaker_projector_scale=1.125` |
+| **Limitations** | speaker-centroid modes are research paths; use only own or consented reference audio |
+
+**Features:** The release is unusually explicit about what was excluded: private speaker registries, training-data metadata and experimental branches that regressed the production reference path are not shipped, leaving only the two conditioning modes that were verified. Separating Apache-2.0 model files from research-only bundled speaker vectors also makes the consent boundary clear for a code-switching voice-cloning system.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/OpenFormosa/BlueMagpie-TTS)
+[![Demo][link-demo]](https://huggingface.co/spaces/OpenFormosa/BlueMagpie-TTS)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:bluemagpie-tts.md -->
 <!-- MODEL:gepard.md -->
 <details id="gepard">
 <summary>Gepard</summary>
@@ -3749,6 +4448,10 @@ Models that can generate audio from multiple input modalities (video, text, imag
 
 | Model | Text | Video | Audio | Max Duration | Sample Rate | License |
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- |
+| [AmphionLive-1.0-0.6B](#amphionlive-0-6b) | ✅ | ❌ | ✅ | — | — | ![Apache 2.0][license-apache-2.0] |
+| [Sophon-Realtime 4B Flash](#sophon-realtime-4b-flash) | ✅ | ❌ | ✅ | — | 24 kHz | ![Apache 2.0][license-apache-2.0] |
+| [Sophon-Realtime 32B Flash](#sophon-realtime-32b-flash) | ✅ | ✅ | ✅ | — | 24 kHz | ![Apache 2.0][license-apache-2.0] |
+| [Sophon-Realtime v1](#sophon-realtime-v1) | ✅ | ✅ | ✅ | — | 24 kHz | ![Apache 2.0][license-apache-2.0] |
 | [Ming-3.0-audio-flash](#ming-3-0-audio-flash) | ✅ | ❌ | ✅ | — | — | ![MIT][license-mit] |
 | [Ming-3.0-audio-tiny](#ming-3-0-audio-tiny) | ✅ | ❌ | ✅ | — | — | ![MIT][license-mit] |
 | [MiDashengLM-Gen](#midashenglm-gen) | ✅ | ❌ | ❌ | — | 16 kHz | ![Apache 2.0][license-apache-2.0] |
@@ -3768,6 +4471,186 @@ Models that can generate audio from multiple input modalities (video, text, imag
 | [ThinkSound](#thinksound) | ✅ | — | ✅ | — | — | ![Apache 2.0][license-apache-2.0] |
 | [MMAudio](#mmaudio) | ✅ | ✅ | — | — | — | ![Apache 2.0][license-apache-2.0] |
 
+<!-- MODEL:amphionlive-0-6b.md -->
+<details id="amphionlive-0-6b">
+<summary>AmphionLive-1.0-0.6B</summary>
+
+### AmphionLive-1.0-0.6B
+
+**Description:** AmphionLive-1.0 is a multilingual full-duplex speech interaction model from the Amphion team. It processes incoming audio in 80 ms frames while it is speaking, so users can interrupt mid-reply; with the AmphionLive harness it can answer voice questions, call tools and delegate longer tasks to a backend agent. This 0.6B checkpoint is the smallest in the family, intended for scaling studies and ablations. It bundles a BF16 Thinker with the LoRA adapter merged into Qwen3-0.6B, plus the tokenizer, chat template, audio projector and duplex heads. The serving setup pairs it with a streamed ASR encoder from NVIDIA. The authors note that no verified full-server memory measurement exists yet for this checkpoint. AmphionLive's weight contributions are Apache-2.0, the Qwen3 backbone is Apache-2.0, and the MiMo-derived chat template keeps MIT terms.
+
+**Release Date:** December 5, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Text** | ✅ |
+| **Video** | ❌ |
+| **Audio** | ✅ |
+| **Max Duration** | not stated |
+| **Sample Rate** | not stated |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | 0.6B |
+| **Base Model** | Qwen/Qwen3-0.6B with merged LoRA adapter |
+| **Duplex** | full duplex with mid-reply barge-in |
+| **Frame Size** | 80 ms |
+| **Capabilities** | voice question answering, tool calling, delegation to a backend agent |
+| **Serving** | AmphionLive harness with a streamed ASR encoder from nvidia/nemotron-3.5-asr-streaming-0.6b |
+| **Family** | 1.7B, 4B, 9B and a shared talker are published separately |
+| **Caveat** | no verified full-server memory measurement for this checkpoint |
+
+**Features:** The 0.6B checkpoint exists to make full-duplex behavior measurable as a scaling variable: same architecture and duplex heads as the larger family, but a tiny merged LoRA Thinker on Qwen3-0.6B. Publishing the EmiliaDuplex training set alongside it lets the turn-taking behavior be studied rather than only demonstrated.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/AmphionLive/AmphionLive-1.0-0.6B)
+[![GitHub][link-github]](https://github.com/AmphionTeam/AmphionLive)
+[![Website][link-website]](https://amphionlive.github.io/)
+[![arXiv][link-arxiv]](https://arxiv.org/abs/2612.13684)
+[![Dataset][link-dataset]](https://huggingface.co/datasets/AmphionLive/EmiliaDuplex)
+[![Collection][link-collection]](https://huggingface.co/AmphionLive)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:amphionlive-0-6b.md -->
+<!-- MODEL:sophon-realtime-4b-flash.md -->
+<details id="sophon-realtime-4b-flash">
+<summary>Sophon-Realtime 4B Flash</summary>
+
+### Sophon-Realtime 4B Flash
+
+**Description:** Sophon-Realtime 4B Flash is the small build of Adventists AI's full-duplex voice family. It listens while you talk, waits through pauses, answers in about 0.2 s and stops as soon as you cut in; it also back-channels and produces sound tags. The 4B brain is `DuplexJev-4B-Para` with a tag-writing adapter merged in, and this Flash build runs on one 24 GB GPU or a 16 GB Mac. The authors are explicit about the trade-off: conversation skills and Full-Duplex-Bench scores stay close to the 32B builds, but world knowledge drops sharply (VoiceBench 62.4 vs 82.8; Big Bench Audio 44.3% vs 81.8%) and there is no tool calling or vision. It is positioned for local demos, companions, characters and turn-taking research, with the 32B builds or hosted API for answers that must be right. Code and weights are Apache-2.0.
+
+**Release Date:** November 16, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | 4B thinker in BF16 |
+| **Text** | ✅ |
+| **Video** | ❌ |
+| **Audio** | ✅ |
+| **Max Duration** | not stated |
+| **Sample Rate** | 24 kHz output |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Duplex** | full duplex with barge-in, back-channels and pause handling |
+| **First Audio** | about 0.2 s |
+| **Hardware** | one 24 GB GPU, or a 16 GB Mac |
+| **Architecture** | DuplexJev-4B-Para brain with merged tag-writing adapter, talker and voices |
+| **Voice Cloning** | ✅ |
+| **Voicebench** | 62.4 (32B family: 82.8) |
+| **Big Bench Audio** | 44.3% (32B family: 81.8%) |
+| **Comparison** | ahead of Haru-4B, PersonaPlex-7B and Moshi on VoiceBench, Big Bench Audio and Full-Duplex-Bench in the authors' same-pipeline test |
+| **Limitations** | no tool calling, no vision, materially less knowledge than the 32B builds |
+| **Versions** | weights 1.4.0, code 1.6.3 |
+| **Deployment** | vLLM-Omni one-command start script; OpenAI `/v1/realtime` protocol |
+
+**Features:** The interesting result is not a new architecture but an honest scaling study: the same full-duplex design that needs an 80 GB GPU at 32B is compressed to a 4B brain that fits one 24 GB GPU or a 16 GB Mac while retaining turn-taking, barge-in, back-channels and paralinguistic tags. The authors publish the exact questions, judge and pipeline for all four compared systems, and state where the small model is not competitive — no tools, no vision, and substantially weaker knowledge — so the checkpoint is clearly scoped to local interaction and research rather than general voice assistance.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/adventists-ai/Sophon-Realtime-4B-Flash)
+[![GitHub][link-github]](https://github.com/adventists-ai/sophon-realtime)
+[![Demo][link-demo]](https://huggingface.co/spaces/adventists-ai/Sophon-Realtime?mode=rt4b)
+[![Website][link-website]](https://www.adventists.ai/)
+[![Predecessor][link-predecessor]](https://huggingface.co/adventists-ai/Sophon-Realtime-v1)
+[![Dataset][link-dataset]](https://huggingface.co/datasets/adventists-ai/sophon-realtime-4b-compare)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:sophon-realtime-4b-flash.md -->
+<!-- MODEL:sophon-realtime-32b-flash.md -->
+<details id="sophon-realtime-32b-flash">
+<summary>Sophon-Realtime 32B Flash</summary>
+
+### Sophon-Realtime 32B Flash
+
+**Description:** Sophon-Realtime 32B Flash is the high-throughput build of the Sophon-Realtime v1 family. All three builds share the same 32B thinker — the strongest open full-duplex brain in the authors' comparison, with VoiceBench 82.8 and Big Bench Audio 81.8% — but Flash changes how the reply becomes sound, trading some paralinguistic expressiveness for users per GPU. It reaches first audio in about 0.22 s and supports up to 40 concurrent streams on one 80 GB GPU (0.58–0.67 s at 40 users in the 1.6.3 measurement). It accepts 3–10 s zero-shot voice cloning, speaks Chinese, English and Japanese, writes sound tags, supports spoken tool calling via an OpenAI GPT-Live-compatible gateway, and can LoRA-fine-tune the thinker while leaving hearing, voice and turn-taking untouched. Weights and code are Apache-2.0; a BF16 thinker variant is published separately.
+
+**Release Date:** November 7, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | 32B thinker with FP8 quantization; BF16 variant published separately |
+| **Text** | ✅ |
+| **Video** | ✅ |
+| **Audio** | ✅ |
+| **Max Duration** | not stated |
+| **Sample Rate** | 24 kHz output |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Duplex** | full duplex with early drafting, barge-in and back-channels |
+| **First Audio** | 0.22 s at one stream; 0.58 / 0.67 s at 40 streams |
+| **Concurrency** | up to 40 users per 80 GB GPU |
+| **Languages** | Chinese, English, Japanese |
+| **Voice Cloning** | ✅ |
+| **Architecture** | one vLLM-Omni model with thinker, talker and voices; flash plugin and start scripts bundled |
+| **Tool Calling** | Full-Duplex-Bench v3 Pass@1 48% with 100% response rate |
+| **Voicebench** | 82.8; big_bench_audio: 81.8% (shared 32B brain) |
+| **Hardware** | one 80 GB GPU; ~64 GB for the separate BF16 build |
+| **Version** | v1.2.0 dated November 13, 2026; measured November 29 with code 1.6.3 |
+| **Deployment** | `/v1/chat/completions` and `/v1/realtime`; optional live gateway for GPT-Live clients |
+
+**Features:** Flash isolates the serving trade-off inside a shared-brain family: the thinker, hearing and turn-taking are identical to Tag, but the sound path is optimized so a single 80 GB GPU can host 40 simultaneous conversations with about 0.22 s to first audio. The authors publish the concurrency curve rather than only the single-stream number, and keep the same APIs across Tag and Flash so a deployment can switch builds without changing clients. That makes the release a practical high-density option for call-centre and in-car assistants rather than a separate model claiming new quality.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/adventists-ai/Sophon-Realtime-32B-Flash)
+[![GitHub][link-github]](https://github.com/adventists-ai/sophon-realtime)
+[![Demo][link-demo]](https://huggingface.co/spaces/adventists-ai/Sophon-Realtime)
+[![Website][link-website]](https://www.adventists.ai/)
+[![Predecessor][link-predecessor]](https://huggingface.co/adventists-ai/Sophon-Realtime-v1)
+[![Collection][link-collection]](https://huggingface.co/collections/adventists-ai/sophon-realtime-6afb357253a3a8905ad758b0)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:sophon-realtime-32b-flash.md -->
+<!-- MODEL:sophon-realtime-v1.md -->
+<details id="sophon-realtime-v1">
+<summary>Sophon-Realtime v1</summary>
+
+### Sophon-Realtime v1
+
+**Description:** Sophon-Realtime v1 is an open full-duplex voice model family from Adventists AI. The family shares one 32B "brain" — a thinker that listens continuously, decides turn-taking in a single token, and writes a tagged text reply — while three builds differ only in how that reply becomes sound: Tag (paralinguistic voice), Flash (throughput; up to 40 concurrent users per 80 GB GPU) and E2E (continuous speech vectors, ~0.25 s first audio). This repository holds the recommended 32B-Tag weights, byte-identical to `Sophon-Realtime-32B-Tag`. The model hears how something is said — hesitation, sarcasm, laughter, sighs — and performs it in its own voice rather than reading the tag aloud. It supports barge-in, back-channels, spoken tool calling through an OpenAI GPT-Live-compatible gateway, zero-shot voice cloning from a 3–10 s clip, and LoRA fine-tuning of the thinker. Code and weights are Apache-2.0.
+
+**Release Date:** November 7, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | 32B thinker; E2E talker about 350M |
+| **Text** | ✅ |
+| **Video** | ✅ |
+| **Audio** | ✅ |
+| **Max Duration** | not stated |
+| **Sample Rate** | 24 kHz output |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Duplex** | full duplex — listens while speaking, drafts during pauses, drops drafts on interruption |
+| **Turn Taking** | single-token decision for finished / still talking / back-channel / thinking |
+| **Architecture** | DuplexJev 32B speech-decision thinker + talker + voices, served as one vLLM-Omni model |
+| **Variants** | Tag (this repo), Flash, E2E; 4B-Flash for smaller GPUs |
+| **Voice Cloning** | ✅ |
+| **Tool Calling** | Full-Duplex-Bench v3 Pass@1 48% with 100% response rate; OpenAI GPT-Live-compatible live mode |
+| **Voicebench** | 82.8 (level with GPT-4o-mini-Audio; #1 among open full-duplex models) |
+| **Big Bench Audio** | 81.8% |
+| **Paralinguistic Understanding** | 48.6 on LISTEN / StressTest / MSPB, #1 overall |
+| **Nvvs Superbench** | 0.86 Chinese / 0.80 English with the Tag build |
+| **First Audio** | about 0.22 s with Flash, 0.25 s with E2E |
+| **Concurrency** | up to 16 users per GPU for Tag and E2E, 40 for Flash |
+| **Hardware** | one 80 GB GPU per build; one command via vLLM-Omni |
+| **Fine Tuning** | LoRA on the thinker with ms-swift; audio encoder and turn-taking stay frozen |
+| **Version** | v1.2.0 dated November 13, 2026 (repository created November 7) |
+
+**Features:** The brain keeps listening while it talks and writes a reply from the first pause; if the user cuts in, the draft is discarded before it is heard. Turn-taking is a single token from the same model that writes the reply, so there is no separate VAD/endpointing stage to tune. The other distinctive piece is paralinguistics: the thinker is rated #1 on tone understanding and emits sound tags that the voice stage performs as laughter, sighs or throat-clearing. Publishing code and 32B weights under Apache-2.0, with a GPT-Live-compatible gateway and LoRA fine-tuning that leaves turn-taking untouched, makes the design usable rather than just demoable.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/adventists-ai/Sophon-Realtime-v1)
+[![GitHub][link-github]](https://github.com/adventists-ai/sophon-realtime)
+[![Demo][link-demo]](https://huggingface.co/spaces/adventists-ai/Sophon-Realtime)
+[![Blog][link-blog]](https://www.adventists.ai/research/)
+[![Collection][link-collection]](https://huggingface.co/collections/adventists-ai/sophon-realtime-6afb357253a3a8905ad758b0)
+[![Paper][link-paper]](https://arxiv.org/abs/2609.21967)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:sophon-realtime-v1.md -->
 <!-- MODEL:ming-3-0-audio-flash.md -->
 <details id="ming-3-0-audio-flash">
 <summary>Ming-3.0-audio-flash</summary>
@@ -4529,6 +5412,9 @@ fidelity* (parrot the speaker poorly), rarely both.
 
 | Model | Type | Bandwidth Extension | Inpainting | License |
 | :--- | :---: | :---: | :---: | :--- |
+| [HarmoChrono](#harmochrono) | Voice Isolation | ❌ | ❌ | ![CC BY-NC-SA 4.0][license-cc-by-nc-sa-4.0] |
+| [Inworld Voice Isolator](#voice-isolator) | Voice Isolation | ❌ | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [Clear](#clear) | Speech Enhancement | ❌ | ❌ | ![Other][license-other] |
 | [RE-USE](#re-use) | Universal Speech Enhancement | ✅ | ❌ | ![NVIDIA NC][license-nvidia-noncommercial] |
 | [NovaSR](#novasr) | Audio Super-Resolution | ✅ | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [QuarkAudio-UniSE](#quarkaudio-unise) | Universal Speech Enhancement | ❌ | ❌ | ![Apache 2.0][license-apache-2.0] |
@@ -4538,6 +5424,115 @@ fidelity* (parrot the speaker poorly), rarely both.
 | [ZipEnhancer](#zipenhancer) | Acoustic Noise Suppression | ❌ | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [AudioSR](#audiosr) | Audio Super-Resolution | ✅ | ❌ | ![Apache 2.0][license-apache-2.0] |
 
+<!-- MODEL:harmochrono.md -->
+<details id="harmochrono">
+<summary>HarmoChrono</summary>
+
+### HarmoChrono
+
+**Description:** HarmoChrono is a family of compact causal streaming voice isolators from VoVanPhuc, with four presets: `pro` and `base` at 48 kHz and `pro_16k` and `base_16k` at 16 kHz. They are designed for local CPU, browser (WebGPU/WASM) and real-time voice AI pipelines such as Pipecat, LiveKit and WebRTC. The INT8 presets range from 13.1 MB to 27.6 MB and run in strict real time on four CPU threads with 50–53 ms delay; streaming state RAM is 6.52–24.68 MB versus 914.4 MB for Inworld RT 58M. Every preset ships pure ONNX Opset-17 graphs in FP32, FP16, INT8 and optional INT4 forms with no custom ops and no PyTorch dependency. On LibriSpeech Babble the Pro preset cuts WER to 44.89% versus 57.09% for Inworld RT 58M, and on DNS-2020 with reverb it reaches PESQ 1.90 and SDR +5.2 dB. Code, SDK and demos are Apache-2.0; pre-trained checkpoints are CC BY-NC-SA 4.0.
+
+**Release Date:** December 7, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Type** | Voice Isolation |
+| **Bandwidth Extension** | ❌ |
+| **Inpainting** | ❌ |
+| **License** | ![CC BY-NC-SA 4.0][license-cc-by-nc-sa-4.0] |
+| **Presets** | pro 48 kHz at 22.6M, base 48 kHz at 12.5M, pro_16k and base_16k |
+| **Model Sizes** | 13.1 MB base_16k, 24.7 MB pro_16k, 15.5 MB base, 27.6 MB stem-protected INT8 pro |
+| **Latency** | 50.0 ms for pro_16k, 52.67 ms for pro |
+| **Streaming State Ram** | 24.68 / 10.03 MB at 48 kHz and 16.08 / 6.52 MB at 16 kHz |
+| **Formats** | pure ONNX Opset-17 FP32/FP16/INT8 plus optional INT4 with `com.microsoft::MatMulNBits` |
+| **Runtimes** | Python, browser WebGPU and WASM, C++, mobile; no PyTorch dependency |
+| **Quality** | 44.89% / 47.79% LibriSpeech Babble WER versus 57.09% for Inworld RT 58M; PESQ 1.90 and SDR +5.2 dB on DNS-2020 with reverb |
+| **Pipelines** | Pipecat, LiveKit, WebRTC |
+| **Version** | v1.1.0 adds native 16 kHz presets and 74% lower bystander leakage during pauses |
+
+**Features:** The state-size number is the differentiator: a causal band-split design keeps streaming memory in single-digit to tens of megabytes instead of the nearly 1 GB reported for Inworld RT 58M, and exporting to plain ONNX Opset-17 lets the same checkpoint run in a browser or on a phone without custom operators. Publishing 16 kHz presets alongside 48 kHz ones acknowledges that voice AI pipelines often run at 16 kHz.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/VoVanPhuc/HarmoChrono)
+[![Demo][link-demo]](https://huggingface.co/spaces/VoVanPhuc/HarmoChrono)
+[![Dataset][link-dataset]](https://huggingface.co/datasets/SPARCO-project/benchmark_DEMAND_noise)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:harmochrono.md -->
+<!-- MODEL:voice-isolator.md -->
+<details id="voice-isolator">
+<summary>Inworld Voice Isolator</summary>
+
+### Inworld Voice Isolator
+
+**Description:** Inworld Voice Isolator v1 is a pair of 48 kHz voice-isolation models that remove surrounding sound from speech while leaving the target voice — including its laughter, breaths and sighs — as recorded. The offline checkpoint is two-sided over 8 s chunks; the realtime checkpoint is causal with trained 0, 20 or 40 ms look-ahead and 63 ms algorithmic latency at 20 ms. Both use the same architecture: each frame's spectrum is split into 46 bands, tokenized at width 512, then refined by seven alternating blocks. Subtracting the output from the input yields the removed background. The authors are careful to call this denoising, not restoration — it restores no lost bandwidth and is not a speaker selector; restoration is planned for v2. Trained on about 10,000 hours of unique audio, with code and weights under Apache-2.0.
+
+**Release Date:** November 14, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Type** | Voice Isolation |
+| **Bandwidth Extension** | ❌ |
+| **Inpainting** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | 64.0M offline / 58.2M realtime |
+| **Sample Rate** | 48 kHz mono |
+| **Architecture** | 46-band spectral tokenizer at width 512, seven alternating refinement blocks |
+| **Offline Model** | voice-isolator-v1 — bidirectional over 8 s chunks with 2 s overlap |
+| **Realtime Model** | voice-isolator-v1-realtime — causal, 0/20/40 ms trained look-ahead, 63 ms algorithmic latency at 20 ms |
+| **Training Data** | approximately 10,000 hours of unique audio, paired speech with noise, music, rooms, transient events and competing talkers |
+| **Behavior** | preserves the speaker's own nonverbal sounds, level and timing; invents nothing; does not separate two speakers |
+| **Runtimes** | CUDA, Apple Metal (mps) and CPU; CLI and Python SDK |
+| **Evaluation** | Inworld VIBE (Voice Isolation Benchmark and Evals), separate denoising and restoration boards |
+
+**Features:** The useful distinction here is scope: v1 targets denoising rather than the broader "speech enhancement" claim, and the card draws the line explicitly — it will not pick one speaker out of a crowd and will not rebuild missing bandwidth. Publishing both a bidirectional 64M offline model and a causal 58M model with 63 ms latency from one architecture, plus the VIBE benchmark that scores them separately from restoration systems, gives a clean baseline for the voice-isolation layer in live speech pipelines.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/inworld/voice-isolator)
+[![GitHub][link-github]](https://github.com/inworld-ai/voice-isolator)
+[![Demo][link-demo]](https://github.com/inworld-ai/voice-isolator/blob/main/demo/README.md)
+[![Benchmark][link-benchmark]](https://github.com/inworld-ai/voice-isolator/blob/main/bench/README.md)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:voice-isolator.md -->
+<!-- MODEL:clear.md -->
+<details id="clear">
+<summary>Clear</summary>
+
+### Clear
+
+**Description:** Clear is an on-device speech enhancement model from Desert Ant Labs that reduces noise, removes room echo and normalizes loudness, outputting 48 kHz audio. On Apple platforms all 492 operations of the Core ML model run on the Neural Engine as reported by `MLComputePlan`; on iOS 27 and macOS 27 the Swift SDK uses Core AI with fp16 weights, falling back to Core ML elsewhere. A 60-second clip through the full `clear-studio` SDK pipeline runs at 413x real time on an iPhone 17 Pro using the Core AI build, versus 366x with Core ML. LiteRT `.tflite` files cover Android, Linux, Windows and the browser, and ONNX files are available for other runtimes. The SDK masters stereo channels jointly with one gain and limiter envelope, preserving the recorded stereo image. Clear does not separate sources — overlapping speakers stay overlapping. It uses the Desert Ant Labs Source-Available License, free for most apps with a commercial license required at scale.
+
+**Release Date:** May 14, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Type** | Speech Enhancement |
+| **Bandwidth Extension** | ❌ |
+| **Inpainting** | ❌ |
+| **License** | ![Other][license-other] |
+| **Sample Rate** | 48 kHz output |
+| **Operations** | 492 Core ML operations, all on the Apple Neural Engine |
+| **Speed** | 413x real time on iPhone 17 Pro via Core AI, 366x via Core ML, on a 60 s clip through the full SDK pipeline |
+| **Capabilities** | denoise, dereverberate, loudness-normalize with target LUFS presets |
+| **Stereo** | joint mastering with one gain and one limiter envelope; optional per-channel LUFS balancing |
+| **Runtimes** | Swift SDK on Apple platforms, LiteRT on Android/Linux/Windows/browser, ONNX elsewhere |
+| **Limitations** | does not separate sources; overlapping speakers remain overlapping |
+
+**Features:** Running all 492 Core ML operations on the Neural Engine, with a measured 413x real-time factor through the whole SDK rather than just the model, makes Clear a genuine on-device enhancer rather than a cloud feature. Joint stereo mastering with a single gain and limiter envelope avoids the image collapse that per-channel normalization would cause.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/desert-ant-labs/clear)
+[![Website][link-website]](https://license.desertant.com/)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:clear.md -->
 <!-- MODEL:re-use.md -->
 <details id="re-use">
 <summary>RE-USE</summary>
@@ -4835,6 +5830,12 @@ source-separation model.
 
 | Model | Languages | Streaming | License |
 | :--- | :--- | :---: | :--- |
+| [Kanaria v1.0](#kanaria) | Japanese | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [Odesa-1 Pro](#odesa-1-pro) | English plus 36 | ✅ | ![CC BY-NC 4.0][license-cc-by-nc-4.0] |
+| [Cohere Transcribe 2](#cohere-transcribe-2) | 14 | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [Odesa-1 Fast](#odesa-1-fast) | English | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [Odesa-1 Mini](#odesa-1-mini) | English | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [VoxNexus-ASR-en-24M-v1](#voxnexus-asr-en-24m-v1) | English | ✅ | ![Other][license-other] |
 | [Xiaomi-CocktailASR-1](#xiaomi-cocktailasr-1) | Chinese, English | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [BuzzASR](#buzz-asr) | 102 | ❌ | ![MIT][license-mit] |
 | [VibeVoice-ASR-Streaming-7B](#vibevoice-asr-streaming-7b) | 10 | ✅ | ![MIT][license-mit] |
@@ -4860,6 +5861,234 @@ source-separation model.
 | [SenseVoice](#sensevoice) | Multilingual | ✅ | ![Other][license-other] |
 | [FunASR](#funasr) | 50+ | ✅ | ![MIT][license-mit] |
 
+<!-- MODEL:kanaria.md -->
+<details id="kanaria">
+<summary>Kanaria v1.0</summary>
+
+### Kanaria v1.0
+
+**Description:** Kanaria v1.0 is a Japanese speech recognition model from Parakeet Inc with approximately 262M parameters. The release provides RNN-T ONNX exports for transcribing individual utterances, with q8 and FP32 encoders plus a Python example for sherpa-onnx. The final training epoch used about 44,300 hours of Japanese speech, and parts of the model were initialized from ReazonSpeech k2 v2 and ModernBERT-Ja-70M. Accuracy is reported as strict, flexible and kana CER on five asr-ja-bench test sets using the jacer metrics, with a duration-weighted mean. CPU speed was measured with sherpa-onnx 2.0.3 on four P-cores of an Intel i9-12900K over 500 utterances, three runs, median RTF. The model weights and ONNX exports are Apache-2.0; ModernBERT-derived parts retain MIT terms. A companion app, Parapper, uses Kanaria for real-time microphone and system-audio transcription.
+
+**Release Date:** December 9, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ✅ |
+| **Languages** | Japanese |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | approximately 262M |
+| **Architecture** | RNN-T with quantized or FP32 ONNX encoder, decoder and joiner |
+| **Training Data** | about 44,300 hours of Japanese speech in the final epoch |
+| **Evaluation** | strict/flex/kana CER with jacer on five asr-ja-bench sets, duration-weighted mean |
+| **Cpu Benchmark** | sherpa-onnx 2.0.3 on four i9-12900K P-cores, 500 utterances x 3 runs, median RTF |
+| **Input Duration** | about 0.09 to 60 s per utterance |
+
+**Features:** Kanaria targets the often-neglected Japanese CPU inference path: plain ONNX RNN-T exports, a quantized encoder, and benchmarks that report three CER conventions rather than one. Training on 44,300 hours and publishing the full five-set evaluation makes it a reproducible baseline for Japanese ASR on ordinary hardware.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/Parakeet-Inc/kanaria)
+[![GitHub][link-github]](https://github.com/Parakeet-Inc/Parapper-ASR)
+[![Benchmark][link-benchmark]](https://huggingface.co/datasets/third-intelligence/asr-ja-bench)
+[![Predecessor][link-predecessor]](https://huggingface.co/reazon-research/reazonspeech-k2-v2)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:kanaria.md -->
+<!-- MODEL:odesa-1-pro.md -->
+<details id="odesa-1-pro">
+<summary>Odesa-1 Pro</summary>
+
+### Odesa-1 Pro
+
+**Description:** Odesa-1 Pro is Spero AI's flagship speech-to-text system. It combines diverse open-weight acoustic front-end streams with three learned neural arbiters and weighted confusion-network decoding (WCN-ROVER plus MC-MBR). The primary arbiter is a 26.6B-A3.8B mixture-of-experts model trained by Spero, supported by a 2.04B Qwen3-ASR arbiter, a 33.7B Nemotron-3.5 stream for long-form and stream handling, and a 36-language Gemma-4-E4B arbiter for multilingual and code-switched speech. On the Hugging Face Open ASR Leaderboard v1.18.2 it is the #1 open-weight system and #3 overall at 4.96% WER; on the held-out Private Audio benchmark it is #1 overall at 6.90% WER, sweeping all three accent and speech groupings. It supports batch, REST, server-sent events and real-time WebSocket streaming at roughly 24 ms. Weights and pipeline code are CC BY-NC 4.0; upstream front-end streams keep their own licenses.
+
+**Release Date:** December 9, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ✅ |
+| **Languages** | English plus 36-language and code-switching arbiter |
+| **Streaming** | ✅ |
+| **License** | ![CC BY-NC 4.0][license-cc-by-nc-4.0] |
+| **Architecture** | multi-stream front ends, three neural arbiters, WCN-ROVER and MC-MBR decoding |
+| **Primary Arbiter** | 26.6B total / 3.8B active MoE in 16 BF16 safetensors |
+| **Secondary Arbiters** | 2.04B Qwen3-ASR cross-architecture, 33.7B Nemotron-3.5 WiSE-FT, Gemma-4-E4B multilingual WiSE-FT |
+| **Open Asr Leaderboard** | #1 open-weight, #3 overall at 4.96% WER, v1.18.2 |
+| **Held Out Private Audio** | 6.90% WER, #1 overall and #1 in all 3 groupings |
+| **Api** | drop-in OpenAI-compatible REST, SSE and `/v1/audio/stream` WebSocket server |
+| **Serving** | vLLM plugin for the 26.6B MoE architecture |
+| **Commercial Use** | hosted API available; commercial self-hosting requires a separate license |
+
+**Features:** Rather than betting on one acoustic model, Odesa-1 Pro runs several heterogeneous front ends and lets learned arbiters resolve disagreements through weighted confusion-network fusion. Publishing the orchestration and fusion code makes the multi-system design inspectable, and the separate English, streamed, long-form and multilingual arbiters show where specialization is worth the serving cost.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/SperoAI/odesa-1-pro)
+[![Website][link-website]](https://spero.audio)
+[![Benchmark][link-benchmark]](https://huggingface.co/spaces/hf-audio/open_asr_leaderboard)
+[![Successor][link-successor]](https://huggingface.co/SperoAI/odesa-1-fast)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:odesa-1-pro.md -->
+<!-- MODEL:cohere-transcribe-2.md -->
+<details id="cohere-transcribe-2">
+<summary>Cohere Transcribe 2</summary>
+
+### Cohere Transcribe 2
+
+**Description:** Cohere Transcribe 2 is a 2B-parameter open-weight speech recognition model covering 14 languages, succeeding the March 2026 release. It adds word-level timestamps, automatic language detection, verbatim or clean transcript modes, and standalone forced alignment — all from a single FastConformer encoder pass. The encoder uses rotary position embeddings, QK normalization, SwiGLU and RMSNorm; a lightweight grouped-query-attention Transformer decoder generates tokens, and two small heads time the words at 80 ms resolution. At release it was the most accurate open model on the Open ASR Leaderboard, third overall behind two commercial APIs, and it led the Far-field ASR Leaderboard; a 450M Nano sibling outperforms the previous 2B release across all 14 languages. vLLM serves 4,310 RTFx on long audio on one H100. Native token-by-token streaming is not supported, though VAD-segmented streaming over WebSockets works. Apache-2.0.
+
+**Release Date:** December 4, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ✅ |
+| **Languages** | 14 (Arabic, German, Greek, English, Spanish, French, Italian, Japanese, Korean, Dutch, Polish, Portuguese, Vietnamese, Chinese) |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | 2B, with a 450M Nano sibling |
+| **Architecture** | FastConformer encoder with RoPE, QK normalization, SwiGLU and RMSNorm; GQA Transformer decoder; two timestamp heads |
+| **Timestamps** | word-level at 80 ms resolution; token-level timing for Chinese, Japanese and Korean |
+| **Transcript Modes** | verbatim and clean |
+| **Language Detection** | automatic, or set explicitly; auto matches explicit language on clips of 4 s or longer |
+| **Long Form** | audio over 35 s split at quiet points and rejoined via `audio_chunk_index` |
+| **Throughput** | 4,310 RTFx on long audio and 3,969 RTFx with 80 ms timestamps on one H100 through vLLM |
+| **Serving** | vLLM layout repo `cohere-transcribe-2.0-vllm`; fast-gpu-asr with FP8 encoder GEMMs and CUDA graphs |
+| **Limitations** | no native streaming and no unstructured prompting or custom vocabulary |
+
+**Features:** Producing the transcript, word timings and a standalone forced alignment in one encoder pass removes the usual second alignment model. The 80 ms timestamp heads, automatic language detection and explicit clean/verbatim modes make the same checkpoint useful for both captioning and alignment work, and the authors publish per-dataset FLEURS error rates plus a human preference study rather than a single leaderboard number.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)
+[![Demo][link-demo]](https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0)
+[![Blog][link-blog]](https://cohere.com/blog/transcribe-2)
+[![Paper][link-paper]](https://cohere.com/research/papers/cohere-transcribe-2-0-robust-speech-recognition-with-timestamps-2026-12-07)
+[![Benchmark][link-benchmark]](https://huggingface.co/spaces/hf-audio/open_asr_leaderboard)
+[![Predecessor][link-predecessor]](https://huggingface.co/CohereLabs/cohere-transcribe-03-2026)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:cohere-transcribe-2.md -->
+<!-- MODEL:odesa-1-fast.md -->
+<details id="odesa-1-fast">
+<summary>Odesa-1 Fast</summary>
+
+### Odesa-1 Fast
+
+**Description:** Odesa-1 Fast is a 26.6B-total / 3.8B-active-parameter mixture-of-experts ASR model from Spero AI / PatientDesk AI, released under Apache-2.0. Evaluated on 100% of the 75,544 official public English utterances (165.35 hours) across nine splits with zero subsampling and no test leakage, it reaches 3.221% AA-PUB average WER — the best commercially permissive standalone open-weight result in the authors' comparison — and 5.233% MAIN-7. The model runs at 127.1 ms p50 single-stream latency on one RTX PRO 6000 and 592.8x RTFx batched on an H200 with lossless DFlash-15 speculative decoding. Weights are 49.7 GiB in BF16 and about 26.3 GiB in online FP8, fitting a single 80–96 GB GPU or a 48 GB L40S with FP8. The repository includes custom vLLM code and a DFlash plugin.
+
+**Release Date:** November 29, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ✅ |
+| **Languages** | English |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | 26.6B total / 3.8B active per token |
+| **Model Size** | 49.7 GiB BF16 safetensors, about 26.3 GiB in online FP8 |
+| **Aa Pub Wer** | 3.221% average over Earnings22-AA and VoxPopuli-AA |
+| **Main 7 Wer** | 5.233% across 69,985 utterances |
+| **Latency** | 127.1 ms p50 at concurrency 1 on RTX PRO 6000; 90–115 ms with FP8 and DFlash-15 |
+| **Throughput** | 592.8x RTFx batched on one H200, over 220x on one L40S |
+| **Decoding** | lossless DFlash-15 speculative decoding with a tuned Triton MoE configuration |
+| **Evaluation** | all 75,544 public English utterances / 165.35 h, official Open ASR Leaderboard normalizer, zero test leakage |
+
+**Features:** The hard part here is evaluation discipline: the authors score every official public utterance rather than a subsample and publish the normalizer and zero-leakage claim alongside the WER. On the systems side, combining a sparsely active MoE with lossless speculative decoding turns a 26.6B model into a commercially permissive ASR option with sub-130 ms single-stream latency and roughly 600x batched throughput.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/SperoAI/odesa-1-fast)
+[![Website][link-website]](https://spero.patientdesk.ai)
+[![Benchmark][link-benchmark]](https://huggingface.co/spaces/hf-audio/open_asr_leaderboard)
+[![Successor][link-successor]](https://huggingface.co/SperoAI/odesa-1-pro)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:odesa-1-fast.md -->
+<!-- MODEL:odesa-1-mini.md -->
+<details id="odesa-1-mini">
+<summary>Odesa-1 Mini</summary>
+
+### Odesa-1 Mini
+
+**Description:** Odesa-1 Mini is a 2.04B-parameter Apache-2.0 English speech-to-text model from Spero AI / PatientDesk AI. Its BF16 weights are 3.8 GiB, small enough to run on a laptop, and it uses the standard `Qwen3ASRForConditionalGeneration` architecture with no custom vLLM plugin. Evaluated on all 75,544 official public English utterances (165.35 hours) across nine splits, it reaches 4.947% MAIN-7 average WER — the best commercially permissive standalone open-weight result in that comparison — and beats OpenAI gpt-transcribe, AssemblyAI Universal-3.5 Pro and ElevenLabs Scribe v2 outright. Batched throughput reaches 583.6x RTFx on one L40S with FP8 and CUDA graphs, transcribing an hour of audio in about 6.2 seconds. Single-clip latency is roughly 105–140 ms on an RTX PRO 6000. Zero benchmark audio or transcripts were used in training or distillation.
+
+**Release Date:** November 29, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ✅ |
+| **Languages** | English |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | 2.04B |
+| **Model Size** | 3.8 GiB BF16 safetensors; about 10.8 GiB VRAM in vLLM FP8 with KV cache |
+| **Architecture** | standard Qwen3ASRForConditionalGeneration, runs in vLLM with no custom plugin |
+| **Main 7 Wer** | 4.947%, #1 commercially permissive standalone open-weight model in the comparison |
+| **Throughput** | 583.6x RTFx batched on one L40S, about 6.2 s per hour of audio |
+| **Latency** | 105–140 ms p50 at concurrency 1 on RTX PRO 6000, about 255 ms on L40S |
+| **Evaluation** | all 75,544 public English utterances / 165.35 h, official normalizer, zero test leakage |
+
+**Features:** A 2B standard-architecture ASR model in under 4 GiB that beats much larger open models and several closed APIs on the same full public split set, while running unmodified in vLLM. The combination of small footprint, Apache-2.0 terms and 583x batched throughput makes it the practical laptop/tier-1-GPU option in the Odesa family.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/SperoAI/odesa-1-mini)
+[![Website][link-website]](https://spero.patientdesk.ai)
+[![Benchmark][link-benchmark]](https://huggingface.co/spaces/hf-audio/open_asr_leaderboard)
+[![Successor][link-successor]](https://huggingface.co/SperoAI/odesa-1-pro)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:odesa-1-mini.md -->
+<!-- MODEL:voxnexus-asr-en-24m-v1.md -->
+<details id="voxnexus-asr-en-24m-v1">
+<summary>VoxNexus-ASR-en-24M-v1</summary>
+
+### VoxNexus-ASR-en-24M-v1
+
+**Description:** VoxNexus-ASR-en-24M-v1 is a compact English automatic speech recognition model from VoxNexus AI. It is a Zipformer transducer that supports both 0.96 s causal streaming and offline decoding from one set of weights, with ONNX and 8-bit MNN exports for phones and other small devices. The technical report pairs it with a Mandarin sibling and Open VN, a unified Mandarin/English benchmark of 47 components and 1,246 hours covering 115 streaming and offline configurations. On Open VN, the 24M model reaches 13.09% English WER in 0.96 s streaming and 11.81% offline, beating much larger systems including Whisper large-v3-turbo and Canary-1B-v2 on English. On the seven public Open ASR Leaderboard sets it reaches 8.03% offline and 9.00% streaming WER. Quantized exports run faster than real time across six tested phones, including a 2 GB 32-bit device. The Hugging Face card is gated; weights are distributed under a custom non-commercial-leaning license.
+
+**Release Date:** November 27, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ✅ |
+| **Languages** | English |
+| **Streaming** | ✅ |
+| **License** | ![Other][license-other] |
+| **Parameters** | 24M |
+| **Architecture** | Zipformer transducer (RNN-T style), one set of weights for causal and offline decoding |
+| **Exports** | ONNX and 8-bit MNN |
+| **Open Vn Wer** | 13.09% streaming and 11.81% offline in English |
+| **Open Asr Leaderboard Wer** | 8.03% offline and 9.00% streaming on seven public English sets |
+| **On Device** | faster than real time in quantized exports on six phones down to a 2 GB 32-bit device |
+| **Limitations** | card access is restricted; license is not Apache/MIT/CC |
+
+**Features:** One Zipformer transducer handles both 0.96 s causal streaming and offline decoding, so a device does not need two models for live and batch transcription. The accompanying Open VN benchmark deliberately weights noisy, far-field, accented, code-switched and child/senior speech, and the six-phone profile including a 2 GB device makes the on-device claim concrete.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/voxnexusai/VoxNexus-ASR-en-24M-v1)
+[![arXiv][link-arxiv]](https://arxiv.org/abs/2612.14803)
+[![GitHub][link-github]](https://github.com/VoxNexusAI/voxnexus-asr-bench)
+[![Collection][link-collection]](https://huggingface.co/collections/voxnexusai/voxnexus-asr)
+[![Benchmark][link-benchmark]](https://huggingface.co/spaces/hf-audio/open_asr_leaderboard)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:voxnexus-asr-en-24m-v1.md -->
 <!-- MODEL:xiaomi-cocktailasr-1.md -->
 <details id="xiaomi-cocktailasr-1">
 <summary>Xiaomi-CocktailASR-1</summary>
@@ -5992,12 +7221,51 @@ Audio autoencoders, codecs, and latent-space tokenizers that compress waveforms 
 
 | Model | Type | Sample Rate | Latent Dim | Modalities | License |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| [KVAE-Audio-Stereo](#kvae-audio-stereo) | Audio VAE | 48 kHz | 128 | Speech, Music, Sound | ![MIT][license-mit] |
 | [ZipCodec](#zipcodec) | Streaming Neural Speech Codec | 16 kHz | 64 | Audio | ![Apache 2.0][license-apache-2.0] |
 | [DSA-Tokenizer](#dsa-tokenizer) | Disentangled Semantic-Acoustic Speech Tokenizer | 24 kHz | — | Audio | ![MIT][license-mit] |
 | [KVAE-Audio](#kvae-audio) | Audio VAE | 48 kHz | 64 | Speech, Music, Sound | ![MIT][license-mit] |
 | [LinaCodec](#linacodec) | Single-Stream Neural Audio Codec | 48 kHz | — | Audio | ![Unknown][license-unknown] |
 | [QuarkAudio-HCodec](#quarkaudio-hcodec) | Dual-Stream Discrete Audio Codec | 16/48 kHz | - | Audio | ![Apache 2.0][license-apache-2.0] |
 
+<!-- MODEL:kvae-audio-stereo.md -->
+<details id="kvae-audio-stereo">
+<summary>KVAE-Audio-Stereo</summary>
+
+### KVAE-Audio-Stereo
+
+**Description:** KVAE-Audio-Stereo is the stereo release of Kandinsky Lab's KVAE-Audio autoencoder. It compresses raw stereo waveforms at 48 kHz into continuous latents with 128 posterior channels, keeping left and right as separate channels rather than folding them into a mono representation. It is designed both for faithful reconstruction across speech, music and general sound and for use as the latent space of a generative model. In the authors' internal text-to-audio pipeline, a fixed 0.6B diffusion transformer trained for 60,000 steps produced better generative quality with the KVAE stereo autoencoder than with SAME-L, Stable Audio 3's autoencoder or the LTX 2.5 audio VAE. Reconstruction is evaluated on about 13 hours of held-out true-stereo material with mel/STFT/MFCC distances, SI-SDR, PESQ and a cross-channel phase coherence metric. MIT licensed.
+
+**Release Date:** November 25, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Type** | Audio VAE |
+| **Bandwidth Extension** | ❌ |
+| **Inpainting** | ❌ |
+| **License** | ![MIT][license-mit] |
+| **Sample Rate** | 48 kHz full-band |
+| **Latent Dim** | 128 channels, stereo |
+| **Modalities** | Speech, Music, Sound |
+| **Channels** | left and right kept as separate waveform channels |
+| **Architecture** | continuous autoencoder, stereo posterior latent |
+| **Generative Evaluation** | fixed 0.6B diffusion transformer trained 60,000 steps on one internal general-audio dataset; compared against SAME-L, Stable Audio 3 autoencoder and LTX 2.5 audio VAE |
+| **Reconstruction Evaluation** | about 13 hours of held-out true-stereo music, speech and effects; mel, STFT, MFCC, waveform L1, SI-SDR, SNR, PESQ and cross-channel phase coherence |
+| **Compression Metric** | waveform samples per latent timestep at 48 kHz |
+
+**Features:** Stereo is treated as a first-class property rather than a post-hoc upmix: left and right remain separate waveform channels through a 128-channel continuous latent, and the evaluation adds cross-channel phase coherence so a reconstruction cannot score well while collapsing the stereo image. Holding the generator, data and step count fixed when swapping autoencoders isolates the latent space as the variable, which is the right experiment for a drop-in codec replacement.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/kandinskylab/KVAE-Audio-Stereo)
+[![GitHub][link-github]](https://github.com/kandinskylab/kvae-audio)
+[![Paper][link-paper]](https://arxiv.org/abs/2611.36545)
+[![Website][link-website]](https://kandinskylab.ai/)
+[![Predecessor][link-predecessor]](https://huggingface.co/kandinskylab/KVAE-Audio)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:kvae-audio-stereo.md -->
 <!-- MODEL:zipcodec.md -->
 <details id="zipcodec">
 <summary>ZipCodec</summary>
@@ -6317,6 +7585,8 @@ Community-maintained leaderboards for tracking and comparing speech models acros
 ### Text-to-Speech
 
 - [Artificial Analysis — Text-to-Speech Leaderboard](https://artificialanalysis.ai/text-to-speech/leaderboard) — Elo-based speech arena ranking TTS models on each provider's native voices, with API pricing and arena voice counts.
+- [🤗 Open TTS Leaderboard](https://huggingface.co/spaces/hf-audio/open_tts_leaderboard) — Hugging Face community benchmark scoring open TTS models on objective quality, intelligibility and throughput across four evaluation sets, with side-by-side audio comparisons.
+- [tts-bench](https://github.com/5uck1ess/tts-bench) · [Demo](https://5uck1ess.github.io/tts-bench/) — Cross-platform benchmark of 108 local TTS models on speed (TTFA, RTFx, memory), listenable samples and NAQ/UTMOS/WER/SIM scores, plus a blind A/B voting arena for default voices and cloning.
 
 ### Speech-to-Text (ASR)
 
@@ -6336,22 +7606,23 @@ This list is continuously evolving. If you have any models to add or updates to 
 
 ---
 
-*Last Updated: November 2026*
+*Last Updated: December 2026*
 
 <!-- MARKDOWN LINKS & IMAGES -->
 [license-mit]: https://img.shields.io/badge/MIT-green?style=flat-square&logo=openldap "MIT"
 [license-apache-2.0]: https://img.shields.io/badge/Apache_2.0-green?style=flat-square&logo=apache "Apache 2.0"
-[license-cc-by-nc-4.0]: https://img.shields.io/badge/CC_BY--NC_4.0-orange?style=flat-square&logo=creativecommons "CC BY-NC 4.0"
-[license-cc-by-4.0]: https://img.shields.io/badge/CC_BY_4.0-green?style=flat-square&logo=creativecommons "CC BY 4.0"
 [license-openmdw-1.1]: https://img.shields.io/badge/OpenMDW_1.1-purple?style=flat-square "OpenMDW 1.1"
 [license-other]: https://img.shields.io/badge/Other-lightgrey?style=flat-square "Other"
+[license-nvidia-noncommercial]: https://img.shields.io/badge/NVIDIA_NC-yellow?style=flat-square&logo=nvidia "NVIDIA NC"
+[license-cc-by-nc-4.0]: https://img.shields.io/badge/CC_BY--NC_4.0-orange?style=flat-square&logo=creativecommons "CC BY-NC 4.0"
 [license-research-only]: https://img.shields.io/badge/Research_Only-orange?style=flat-square "Research Only"
+[license-cc-by-4.0]: https://img.shields.io/badge/CC_BY_4.0-green?style=flat-square&logo=creativecommons "CC BY 4.0"
+[license-openrail-m]: https://img.shields.io/badge/OpenRAIL--M-blueviolet?style=flat-square "OpenRAIL-M"
 [license-fish-audio-community]: https://img.shields.io/badge/Fish_Audio_Community-00788a?style=flat-square "Fish Audio Community"
 [license-mpl-2.0]: https://img.shields.io/badge/MPL_2.0-blue?style=flat-square "MPL 2.0"
-[license-openrail-m]: https://img.shields.io/badge/OpenRAIL--M-blueviolet?style=flat-square "OpenRAIL-M"
 [license-lfm]: https://img.shields.io/badge/LFM-blue?style=flat-square "LFM"
 [license-gpl-3.0]: https://img.shields.io/badge/GPL_3.0-blue?style=flat-square "GPL 3.0"
-[license-nvidia-noncommercial]: https://img.shields.io/badge/NVIDIA_NC-yellow?style=flat-square&logo=nvidia "NVIDIA NC"
+[license-cc-by-nc-sa-4.0]: https://img.shields.io/badge/CC_BY--NC--SA_4.0-orange?style=flat-square&logo=creativecommons "CC BY-NC-SA 4.0"
 [license-unknown]: https://img.shields.io/badge/Unknown-lightgrey?style=flat-square "Unknown"
 
 [link-benchmark]: https://img.shields.io/badge/Benchmark-benchmark-lightgrey?style=flat-square "Benchmark benchmark"

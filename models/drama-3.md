@@ -30,6 +30,8 @@ with a single learned human-preference reward model and no KL penalty.
 - arXiv: https://arxiv.org/abs/2610.18010
 - Website: https://fish.audio
 - Demo: https://speech.fish.audio/
+- Benchmark: https://github.com/5uck1ess/tts-bench
+- Benchmark: https://huggingface.co/spaces/hf-audio/open_tts_leaderboard
 - Predecessor: https://huggingface.co/fishaudio/s2-pro
 
 ## Features

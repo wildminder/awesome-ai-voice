@@ -44,3 +44,4 @@ Unifies generation *and* the full editing/enhancement/separation spectrum in one
 | Tool | Type | Link |
 |------|------|------|
 | ComfyUI-AuK | ComfyUI node | https://github.com/Saganaki22/ComfyUI-AuK |
+| AuK French LoRA | French-adaptation LoRA, 41.3M trainable parameters | https://huggingface.co/Iceky/AuK-French-LoRA |
