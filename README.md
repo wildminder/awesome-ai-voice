@@ -8098,6 +8098,8 @@ Community-maintained leaderboards for tracking and comparing speech models acros
 
 ### Text-to-Speech
 
+- [AIVoiceGenerator.dev](https://aivoicegenerator.dev) - Independent comparison directory of AI voice generators and TTS platforms covering pricing, voice cloning, commercial rights, and API access.
+
 - [Artificial Analysis — Text-to-Speech Leaderboard](https://artificialanalysis.ai/text-to-speech/leaderboard) — Elo-based speech arena ranking TTS models on each provider's native voices, with API pricing and arena voice counts.
 - [🤗 Open TTS Leaderboard](https://huggingface.co/spaces/hf-audio/open_tts_leaderboard) — Hugging Face community benchmark scoring open TTS models on objective quality, intelligibility and throughput across four evaluation sets, with side-by-side audio comparisons.
 - [tts-bench](https://github.com/5uck1ess/tts-bench) · [Demo](https://5uck1ess.github.io/tts-bench/) — Cross-platform benchmark of 108 local TTS models on speed (TTFA, RTFx, memory), listenable samples and NAQ/UTMOS/WER/SIM scores, plus a blind A/B voting arena for default voices and cloning.
