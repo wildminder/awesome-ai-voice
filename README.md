@@ -7,6 +7,7 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 ---
 
 ## Table of Contents
+> Browser Tool Reference: [MKRap Lyria 4 AI Rap](https://mkrap.com/lyria-4-ai-rap) — no-login browser Lyria 4 rap vocal and beat preview.
 
 - [Text-to-Speech (TTS) Models](#text-to-speech-tts-models)
 - [Anything to Audio](#anything-to-audio)
