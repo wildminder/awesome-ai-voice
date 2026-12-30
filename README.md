@@ -6307,6 +6307,7 @@ source-separation model.
 
 | Model | Languages | Streaming | License |
 | :--- | :--- | :---: | :--- |
+| [Lansy-ASR-Arabic-v1](#lansy-asr-arabic-v1) | Arabic, English | ✅ | ![Research Only][license-research-only] |
 | [Haas-ja-v1.5](#haas-ja-v1-5) | Japanese | ✅ | ![Apache 2.0][license-apache-2.0] |
 | [Kanaria v1.0](#kanaria) | Japanese | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [Odesa-1 Pro](#odesa-1-pro) | English plus 36 | ✅ | ![CC BY-NC 4.0][license-cc-by-nc-4.0] |
@@ -6339,6 +6340,42 @@ source-separation model.
 | [SenseVoice](#sensevoice) | Multilingual | ✅ | ![Other][license-other] |
 | [FunASR](#funasr) | 50+ | ✅ | ![MIT][license-mit] |
 
+<!-- MODEL:lansy-asr-arabic-v1.md -->
+<details id="lansy-asr-arabic-v1">
+<summary>Lansy-ASR-Arabic-v1</summary>
+
+### Lansy-ASR-Arabic-v1
+
+**Description:** Lansy-ASR-Arabic-v1 transcribes Arabic dialects and English words inside Arabic speech. It is a 0.76B Zapformer transducer built on GigaAM-Multilingual-v2. The same weights work offline and in streaming mode. Weights are for non-commercial research and evaluation; the inference code is Apache-2.0. The Hugging Face page is gated, access is granted automatically.
+
+**Release Date:** December 30, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Voice Cloning** | ❌ |
+| **Asr** | ✅ |
+| **Languages** | Arabic, English |
+| **Streaming** | ✅ |
+| **License** | ![Research Only][license-research-only] |
+| **Parameters** | 0.76B |
+| **Architecture** | Zapformer encoder, RNN-T decoder |
+| **Timestamps** | word-level |
+| **Wer** | 19.81% average on the six Open Universal Arabic ASR Leaderboard test sets (authors' run) |
+| **Cpu Speed** | 5.2 min per hour of audio on 8 threads of an i7-11700K |
+| **Limitations** | no punctuation, no speaker labels |
+
+**Features:** One set of weights covers offline and streaming recognition of Arabic dialects mixed with English. Streaming costs accuracy: on a 400-clip subset per test set, average WER is 20.02% offline and 22.92% with 640 ms chunks.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/collabo-tech/Lansy-ASR-Arabic-v1)
+[![Website][link-website]](https://lansy.ai/arabic-asr)
+[![Benchmark][link-benchmark]](https://github.com/Natural-Language-Processing-Elm/open_universal_arabic_asr_leaderboard)
+[![Predecessor][link-predecessor]](https://huggingface.co/ai-sage/GigaAM-Multilingual-v2)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:lansy-asr-arabic-v1.md -->
 <!-- MODEL:haas-ja-v1-5.md -->
 <details id="haas-ja-v1-5">
 <summary>Haas-ja-v1.5</summary>
