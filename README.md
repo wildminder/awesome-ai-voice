@@ -24,6 +24,9 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 
 | Model | Voice Cloning | ASR | Languages | Streaming | License |
 | :--- | :---: | :---: | :--- | :---: | :--- |
+| [BakaTTS v4](#bakatts-v4-50m) | ✅ | ❌ | 2 | ❌ | ![CC BY-NC 4.0][license-cc-by-nc-4.0] |
+| [VAC 2.0](#vac-2-0) | ❌ | ❌ | 4 | ✅ | ![Apache 2.0][license-apache-2.0] |
+| [Yuzu-TTS Mini](#yuzu-tts-mini) | ❌ | ❌ | ✅ | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [Kartoffel-TinyVoca v0.4](#kartoffel-tinyvoca-v0-4) | ❌ | ❌ | German | ❌ | ![CC BY 4.0][license-cc-by-4.0] |
 | [Tiny-TTS](#tiny-tts) | ❌ | ❌ | 7 | ❌ | ![Other][license-other] |
 | [Hojo-TTS-Light V2](#hojo-tts-light-v2) | ✅ | ❌ | 2 | ✅ | ![Apache 2.0][license-apache-2.0] |
@@ -32,6 +35,7 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 | [Irodori-TTS-v5-Small](#irodori-tts-v5-small) | ✅ | ❌ | Japanese | ❌ | ![MIT][license-mit] |
 | [MakoraTTS 18M Small](#makoratts-18m-small) | ✅ | ❌ | English | ✅ | ![CC BY 4.0][license-cc-by-4.0] |
 | [VoXtream3](#voxtream3) | ✅ | ❌ | 80 | ✅ | ![CC BY-NC 4.0][license-cc-by-nc-4.0] |
+| [Caesura](#caesura) | ✅ | ❌ | 3 | ✅ | ![Apache 2.0][license-apache-2.0] |
 | [Spero-1](#spero-1) | ❌ | ❌ | English | ✅ | ![Apache 2.0][license-apache-2.0] |
 | [TontaubeV1.1 Turbo](#tontaube-v1-1-turbo) | ✅ | ❌ | 7 | ✅ | ![Other][license-other] |
 | [Quack TTS](#quack-tts) | ❌ | ❌ | English | ❌ | ![Apache 2.0][license-apache-2.0] |
@@ -44,6 +48,7 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 | [TontaubeV1.1](#tontaube-v1-1) | ✅ | ❌ | 7 | ✅ | ![Other][license-other] |
 | [VoxMel](#voxmel) | ✅ | ❌ | English, Mandarin | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [Paradee-8M v1.3](#paradee-8m-v1-3) | ❌ | ❌ | 4 | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [mesm-tts](#mesm-tts) | ❌ | ❌ | ✅ | ✅ | ![Apache 2.0][license-apache-2.0] |
 | [PiVo-1.4M](#pivo-1-4m) | ❌ | ❌ | English | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [Iroha-TTS-V1](#iroha-tts-v1) | ✅ | ❌ | Japanese | ❌ | ![Research Only][license-research-only] |
 | [OGG TTS](#ogg-tts) | ✅ | ❌ | 8 | ✅ | ![Fish Audio Community][license-fish-audio-community] |
@@ -112,6 +117,7 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 | [T5Gemma-TTS](#t5gemma-tts) | ✅ | ❌ | English, Chinese, Japanese | ❌ | ![MIT][license-mit] |
 | [TinyTTS](#tinytts) | ❌ | ❌ | English | ✅ | ![Apache 2.0][license-apache-2.0] |
 | [VoxCPM2](#voxcpm2) | ✅ | ❌ | 30 | ✅ | ![Apache 2.0][license-apache-2.0] |
+| [GPA](#gpa) | ✅ | ✅ | 2 | ✅ | ![Apache 2.0][license-apache-2.0] |
 | [Soprano](#soprano) | ❌ | ❌ | English | ✅ | ![Apache 2.0][license-apache-2.0] |
 | [GLM-TTS](#glm-tts) | ✅ | ❌ | Chinese, English | ✅ | ![Apache 2.0][license-apache-2.0] |
 | [Echo-TTS](#echo-tts) | ✅ | ❌ | English | ❌ | ![MIT][license-mit] |
@@ -145,6 +151,99 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 | [Kimi-Audio](#kimi-audio) | ✅ | ✅ | Multi-lingual | ✅ | ![MIT][license-mit]<br>![Apache 2.0][license-apache-2.0] |
 | [eSpeak-NG](#espeak-ng) | ❌ | ❌ | 100+ | ✅ | ![Other][license-other] |
 
+<!-- MODEL:bakatts-v4-50m.md -->
+<details id="bakatts-v4-50m">
+<summary>BakaTTS v4</summary>
+
+### BakaTTS v4
+
+**Description:** BakaTTS v4 is a 51.63M-parameter bilingual English/Japanese zero-shot voice-cloning text-to-speech model from BakaLabs, with inline EN↔JA code-switching and a Vocos decoder producing 24 kHz audio. It uses clause-weighted ZipVoice upsampling with learned pause duration prediction and ships base, 8-step and 4-step distilled checkpoints in SafeTensors, reaching up to 295x real time on an RTX 5080 Laptop. CC BY-NC 4.0.
+
+**Release Date:** December 30, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | 51.63M |
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | 2 (English, Japanese) |
+| **Streaming** | ❌ |
+| **License** | ![CC BY-NC 4.0][license-cc-by-nc-4.0] |
+| **Sample Rate** | 24 kHz |
+| **Code Switching** | yes (inline EN↔JA) |
+| **Checkpoints** | base studio, 8-step distilled, 4-step distilled |
+| **Speed** | 169x real time (8-step), 295x (4-step) on RTX 5080 Laptop |
+| **Peak Vram** | 250.5 MB |
+
+**Features:** Clause-weighted ZipVoice upsampling with explicit learned pause durations, plus a pure-studio cooldown anneal that removes the 8 kHz cutoff and room tone of the previous version.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/BakaLabs/BakaTTS-v4-50M)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:bakatts-v4-50m.md -->
+<!-- MODEL:vac-2-0.md -->
+<details id="vac-2-0">
+<summary>VAC 2.0</summary>
+
+### VAC 2.0
+
+**Description:** VAC 2.0 is a compact 9.91M-parameter text-to-speech model with eight voices across English, Hindi, Spanish and French, trained from random initialization. It ships as an inference-only bundle: fp32 ONNX (44.2 MB), INT8 ONNX (10.8 MB), stripped PyTorch weights and a local web demo. Apache-2.0.
+
+**Release Date:** December 28, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | 9.91M (4.23M text model + 5.68M decoder) |
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | 4 (English, Hindi, Spanish, French) |
+| **Streaming** | ✅ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Sample Rate** | 24 kHz |
+| **Voices** | 8 (af_heart, af_bella, am_echo, bm_george, hf_beta, hm_omega, ef_dora, ff_siwis) |
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/Seedyai/Vac-2.0)
+[![Demo][link-demo]](https://huggingface.co/spaces/Seedyai/Vac-2.0-demo)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:vac-2-0.md -->
+<!-- MODEL:yuzu-tts-mini.md -->
+<details id="yuzu-tts-mini">
+<summary>Yuzu-TTS Mini</summary>
+
+### Yuzu-TTS Mini
+
+**Description:** Yuzu-TTS Mini is a single-voice English text-to-speech model trained from scratch on one RTX 2070 from a single audiobook reader, with no TTS teacher. Its 1.99M-parameter model file is 8.2 MB, runs on CPU at about 47x real time on one thread, and outputs 24 kHz mono speech for one sentence of up to 500 characters. Apache-2.0.
+
+**Release Date:** December 26, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | 1.99M |
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | 1 (English) |
+| **Streaming** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Sample Rate** | 24 kHz |
+| **Model File** | 8.2 MB (yuzu-mini.npz) |
+| **Training** | 10,133 clips, ~9 h, one reader from Hi-Fi TTS |
+| **Utmos** | 3.846 (Encore release), 3.918 (Coda variant) |
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/Sxlo777/Yuzu-TTS-Mini)
+[![GitHub][link-github]](https://github.com/skins-777/Yuzu-TTS-Mini)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:yuzu-tts-mini.md -->
 <!-- MODEL:kartoffel-tinyvoca-v0-4.md -->
 <details id="kartoffel-tinyvoca-v0-4">
 <summary>Kartoffel-TinyVoca v0.4</summary>
@@ -436,6 +535,42 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 <p align="center">· · · · · · · · · · · · · ·</p>
 </details>
 <!-- /MODEL:voxtream3.md -->
+<!-- MODEL:caesura.md -->
+<details id="caesura">
+<summary>Caesura</summary>
+
+### Caesura
+
+**Description:** Caesura is a 0.6B speech language model trained on unscripted conversation: fillers, pauses and hesitations come from the model itself rather than from tags or text rewriting. One dial sets how lively the speech is (level 0 calm, 1 lively, 2 very lively), and an optional emotion prompt pushes the delivery. It speaks Kazakh, Russian and English in 23 built-in voices or a voice cloned from a 3–10 s clip. Apache-2.0.
+
+**Release Date:** December 3, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | ~620M |
+| **Voice Cloning** | ✅ |
+| **Asr** | ❌ |
+| **Languages** | 3 (Kazakh, Russian, English) |
+| **Streaming** | ✅ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Sample Rate** | 24 kHz |
+| **Voices** | 23 built-in, invented by the model |
+| **Controls** | liveliness level 0–2, optional emotion (happy, sad, angry, surprised, fearful) |
+
+**Features:** Instead of hand-placed hesitation tags, Caesura learns disfluencies from real conversational speech so pauses, "um"s and restarts appear on their own.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/manifestro/caesura-0.6B)
+[![GitHub][link-github]](https://github.com/Manifestro/caesura)
+[![arXiv][link-arxiv]](https://arxiv.org/abs/2612.05410)
+[![Demo][link-demo]](https://huggingface.co/spaces/manifestro/caesura)
+[![Website][link-website]](https://manifestro.io/models/caesura)
+[![PyPI][link-pypi]](https://pypi.org/project/caesura-tts/)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:caesura.md -->
 <!-- MODEL:spero-1.md -->
 <details id="spero-1">
 <summary>Spero-1</summary>
@@ -887,6 +1022,39 @@ A curated list of open-source Text-to-Speech (TTS) and voice cloning models. Mod
 <p align="center">· · · · · · · · · · · · · ·</p>
 </details>
 <!-- /MODEL:paradee-8m-v1-3.md -->
+<!-- MODEL:mesm-tts.md -->
+<details id="mesm-tts">
+<summary>mesm-tts</summary>
+
+### mesm-tts
+
+**Description:** mesm-tts packages ten small English text-to-speech voices distilled from Kokoro-82M, Phonon-31m-en and Paradee-8M v1.1, shipped as ONNX and as a WebAssembly engine (pdn) that runs fully on-device in the browser. The Heart v5.9 voices fit in a 0.61–0.78 MB cold app and reach up to 1,641x real time on one CPU thread, with first audio in 1.3–3.0 ms. Apache-2.0.
+
+**Release Date:** November 5, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | not stated (0.61–6.5 MB model bundles) |
+| **Voice Cloning** | ❌ |
+| **Asr** | ❌ |
+| **Languages** | 1 (English) |
+| **Streaming** | ✅ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Sample Rate** | 24 kHz |
+| **Voices** | 10 (Heart, Wren, Everly, Hadley, Bryony, Maeve, Miles, Trevor, Edwin, Hugh) |
+| **Runtime** | ONNX and WebAssembly (pdn), CPU only |
+| **Speed** | up to 1,641x real time on one CPU thread |
+
+**Features:** A custom WebAssembly engine and compact lossless phonemizer bring the whole cold browser app — model, engine and G2P — under 1 MB.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/mesmertech/mesm-tts)
+[![Website][link-website]](https://mesmer.tools)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:mesm-tts.md -->
 <!-- MODEL:pivo-1-4m.md -->
 <details id="pivo-1-4m">
 <summary>PiVo-1.4M</summary>
@@ -3607,6 +3775,39 @@ edge deployment.
 <p align="center">· · · · · · · · · · · · · ·</p>
 </details>
 <!-- /MODEL:voxcpm2.md -->
+<!-- MODEL:gpa.md -->
+<details id="gpa">
+<summary>GPA</summary>
+
+### GPA
+
+**Description:** GPA (General Purpose Audio) is a 0.3B autoregressive transformer that handles text-to-speech, speech recognition and voice conversion in one model. A distilled GPA-TTS runtime adds zero-shot voice cloning with INT8/INT4 quantization and selectable INT8, FP16 or FP32 decoders for edge deployment. Apache-2.0.
+
+**Release Date:** December 29, 2025
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | 0.3B |
+| **Voice Cloning** | ✅ |
+| **Asr** | ✅ |
+| **Languages** | 2 (English, Chinese) |
+| **Streaming** | ✅ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Tasks** | TTS, ASR, voice conversion |
+| **Runtimes** | PyTorch and ONNX, INT8/INT4 quantized TTS runtime |
+
+**Features:** One shared LLM backbone serves understanding (ASR), generation (TTS) and editing (voice conversion), with a separately distilled runtime for edge TTS.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/Edge0/GPA)
+[![GitHub][link-github]](https://github.com/AutoArk/GPA)
+[![arXiv][link-arxiv]](https://arxiv.org/abs/2601.10770)
+[![Website][link-website]](https://autoark.github.io/GPA/)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:gpa.md -->
 <!-- MODEL:soprano.md -->
 <details id="soprano">
 <summary>Soprano</summary>
@@ -4702,6 +4903,8 @@ Models that can generate audio from multiple input modalities (video, text, imag
 
 | Model | Text | Video | Audio | Max Duration | Sample Rate | License |
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- |
+| [Skydive Duo](#skydive-duo) | ✅ | ❌ | ✅ | — | — | ![CC0 1.0][license-cc0-1.0] |
+| [DragAV](#dragav) | ✅ | ✅ | ❌ | — | — | ![Apache 2.0][license-apache-2.0] |
 | [open-cuddle 4B](#open-cuddle-4b) | ✅ | ❌ | ✅ | — | 24 kHz | ![Apache 2.0][license-apache-2.0] |
 | [Talos Voice 7B](#talos-voice-7b) | ❌ | ❌ | ✅ | — | 24 kHz | ![NVIDIA Open Model][license-nvidia-open-model] |
 | [SoundReactor](#soundreactor) | ❌ | ✅ | ❌ | 8 s | 48 kHz | ![Apache 2.0][license-apache-2.0] |
@@ -4729,6 +4932,82 @@ Models that can generate audio from multiple input modalities (video, text, imag
 | [ThinkSound](#thinksound) | ✅ | — | ✅ | — | — | ![Apache 2.0][license-apache-2.0] |
 | [MMAudio](#mmaudio) | ✅ | ✅ | — | — | — | ![Apache 2.0][license-apache-2.0] |
 
+<!-- MODEL:skydive-duo.md -->
+<details id="skydive-duo">
+<summary>Skydive Duo</summary>
+
+### Skydive Duo
+
+**Description:** Skydive Duo is a full-duplex speech model that can listen while it speaks: if a question is corrected mid-answer, it can pause, take in the correction and change course. A differentiable latent bridge lets a speech tower and a frozen language model exchange information before a transcript exists. The repo ships three speech checkpoints — Duo for full-duplex interaction, Audio MoT for recognition and synthesis, and EditX for rendering text plans. CC0-1.0.
+
+**Release Date:** December 22, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | 27B backbone plus speech towers (15B variant withdrawn) |
+| **License** | ![CC0 1.0][license-cc0-1.0] |
+| **Text** | ✅ |
+| **Video** | ❌ |
+| **Audio** | ✅ |
+| **Max Duration** | not stated |
+| **Sample Rate** | not stated |
+| **Duplex** | full duplex (listens while speaking) |
+| **Base Model** | Qwen/Qwen3.8-27B |
+| **Checkpoints** | Duo (full-duplex), Audio MoT (recognition and synthesis), EditX (text-plan rendering and speech continuation) |
+| **Codec** | DuoCodec |
+
+**Features:** A differentiable latent bridge connects speech towers to a frozen language model before any transcript is available, so the listening stream can reach the reasoning stack directly.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/Skywalker0410/SkydiveDuo)
+[![GitHub][link-github]](https://github.com/Skywalker-yqz/SkydiveDuo)
+[![arXiv][link-arxiv]](https://arxiv.org/abs/2612.27098)
+[![Website][link-website]](https://skywalker-yqz.github.io/SkydiveDuo/)
+[![ModelScope][link-modelscope]](https://www.modelscope.ai/models/Skywalker0410/SkydiveDuo)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:skydive-duo.md -->
+<!-- MODEL:dragav.md -->
+<details id="dragav">
+<summary>DragAV</summary>
+
+### DragAV
+
+**Description:** DragAV generates a moving scene and its stereo soundtrack together from a first frame, a caption and a set of point trajectories. Trajectories reach the video through motion memory tokens and the audio through kinematics tokens at 40 Hz, so impacts line up with motion without any reference audio. It is a LoRA adapter on the FL2VA partition of MiniMax-H3, trained on the DragAV-500K dataset. Apache-2.0.
+
+**Release Date:** December 21, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Parameters** | LoRA adapter on MiniMax-H3 FL2VA (rank 128) |
+| **Text** | ✅ |
+| **Video** | ✅ |
+| **Audio** | ❌ |
+| **Max Duration** | not stated |
+| **Sample Rate** | not stated |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Base Model** | MiniMaxAI/MiniMax-H3 (FL2VA) |
+| **Motion Input** | dense point trajectories |
+| **Output** | video plus stereo audio |
+| **Dataset** | DragAV-500K (500K clips with captions and trajectories) |
+| **Benchmark** | DragAV-Bench (1,000 clips, 200 sounding-object categories) |
+| **Metrics** | trajectory error 7.65 px EPE, audio-motion contact 0.406, event timing error 101 ms |
+
+**Features:** DragAV gives each modality motion signals aligned to its own tokens — motion memory for video and 40 Hz kinematics tokens for audio — instead of conditioning only the video tokens, so sound timing follows the trajectories.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/guangzhaoli/DragAV)
+[![GitHub][link-github]](https://github.com/guangzhaoli/DragAV)
+[![arXiv][link-arxiv]](https://arxiv.org/abs/2612.34078)
+[![Demo][link-demo]](https://drag-av.github.io/)
+[![Dataset][link-dataset]](https://huggingface.co/datasets/guangzhaoli/DragAV-500K)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:dragav.md -->
 <!-- MODEL:open-cuddle-4b.md -->
 <details id="open-cuddle-4b">
 <summary>open-cuddle 4B</summary>
@@ -5818,7 +6097,9 @@ fidelity* (parrot the speaker poorly), rarely both.
 
 | Model | Type | Bandwidth Extension | Inpainting | License |
 | :--- | :---: | :---: | :---: | :--- |
+| [Klyra-VoiceClear-5M](#klyra-voiceclear-5m) | Speech Enhancement | ✅ | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [Overtone](#overtone) | Bandwidth Extension | ✅ | ❌ | ![Apache 2.0][license-apache-2.0] |
+| [Trelis Speaker Separation 1](#speaker-separation-1) | Speaker Separation | ❌ | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [HarmoChrono](#harmochrono) | Voice Isolation | ❌ | ❌ | ![CC BY-NC-SA 4.0][license-cc-by-nc-sa-4.0] |
 | [Inworld Voice Isolator](#voice-isolator) | Voice Isolation | ❌ | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [Scicom voice-isolator-cpu](#voice-isolator-cpu) | Voice Isolation | ❌ | ❌ | ![Apache 2.0][license-apache-2.0] |
@@ -5832,6 +6113,35 @@ fidelity* (parrot the speaker poorly), rarely both.
 | [ZipEnhancer](#zipenhancer) | Acoustic Noise Suppression | ❌ | ❌ | ![Apache 2.0][license-apache-2.0] |
 | [AudioSR](#audiosr) | Audio Super-Resolution | ✅ | ❌ | ![Apache 2.0][license-apache-2.0] |
 
+<!-- MODEL:klyra-voiceclear-5m.md -->
+<details id="klyra-voiceclear-5m">
+<summary>Klyra-VoiceClear-5M</summary>
+
+### Klyra-VoiceClear-5M
+
+**Description:** Klyra-VoiceClear-5M is an ultra-lightweight (~2.22M parameter) causal speech enhancer from Polyvor Labs that works in the 24 kHz complex STFT domain, so it is language-agnostic. It denoises, dereverberates, repairs cheap-microphone EQ and bandwidth, and de-clips in a single forward pass. It ships as ONNX FP32 (8.54 MB) and INT8 (6.74 MB) for real-time CPU inference at RTF 0.22. Apache-2.0.
+
+**Release Date:** December 22, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Type** | Speech Enhancement |
+| **Bandwidth Extension** | ✅ |
+| **Inpainting** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Parameters** | ~2.22M |
+| **Sample Rate** | 24 kHz |
+| **Runtime** | ONNX FP32 (8.54 MB) and INT8 (6.74 MB), CPU RTF 0.216 |
+| **Capabilities** | denoising, dereverberation, cheap-mic EQ and bandwidth repair, light de-clipping |
+| **Evaluation** | SI-SDRi +7.02 dB at 0 dB SNR on LibriTTS-R test.clean |
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/Jahirrrr/Klyra-VoiceClear-5M)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:klyra-voiceclear-5m.md -->
 <!-- MODEL:overtone.md -->
 <details id="overtone">
 <summary>Overtone</summary>
@@ -5866,6 +6176,38 @@ fidelity* (parrot the speaker poorly), rarely both.
 <p align="center">· · · · · · · · · · · · · ·</p>
 </details>
 <!-- /MODEL:overtone.md -->
+<!-- MODEL:speaker-separation-1.md -->
+<details id="speaker-separation-1">
+<summary>Trelis Speaker Separation 1</summary>
+
+### Trelis Speaker Separation 1
+
+**Description:** Trelis Speaker Separation 1 separates a mono mixture into per-speaker 48 kHz tracks for 1 to N speakers across nine languages without enrollment clips or manual speaker timestamps. It splits a 24-layer w2v-BERT encoder into per-speaker branches conditioned on 12.5 Hz speaker-activity probabilities and decodes through a 4-step flow-matching bridge into VoxCPM2's AudioVAE at 48 kHz. Apache-2.0.
+
+**Release Date:** December 12, 2026
+
+| Feature | Value |
+|---------|-------|
+| **Type** | Speaker Separation |
+| **Bandwidth Extension** | ❌ |
+| **Inpainting** | ❌ |
+| **License** | ![Apache 2.0][license-apache-2.0] |
+| **Sample Rate** | 48 kHz |
+| **Languages** | 9 (English, Spanish, Portuguese, French, German, Mandarin, Japanese, Arabic, Hindi) |
+| **Speakers** | 1 to N (up to 14 on the hosted API) |
+| **Runtime** | PyTorch safetensors, ZeroGPU Space |
+| **Architecture** | split 24-layer w2v-BERT encoder + 48.8M DiT flow matching + AudioVAE V2 |
+
+**Features:** Zero-hint separation: a self-extracted voice reference from solo frames replaces external enrollment, and a cross-speaker attention layer coordinates overlapped frames jointly.
+
+**Links:**
+[![HuggingFace][link-huggingface]](https://huggingface.co/Trelis/speaker-separation-1)
+[![Demo][link-demo]](https://huggingface.co/spaces/Trelis/speaker-separation-1)
+
+
+<p align="center">· · · · · · · · · · · · · ·</p>
+</details>
+<!-- /MODEL:speaker-separation-1.md -->
 <!-- MODEL:harmochrono.md -->
 <details id="harmochrono">
 <summary>HarmoChrono</summary>
@@ -8124,6 +8466,7 @@ This list is continuously evolving. If you have any models to add or updates to 
 
 <!-- MARKDOWN LINKS & IMAGES -->
 [license-mit]: https://img.shields.io/badge/MIT-green?style=flat-square&logo=openldap "MIT"
+[license-cc0-1.0]: https://img.shields.io/badge/CC0_1.0-green?style=flat-square&logo=creativecommons "CC0 1.0"
 [license-apache-2.0]: https://img.shields.io/badge/Apache_2.0-green?style=flat-square&logo=apache "Apache 2.0"
 [license-nvidia-open-model]: https://img.shields.io/badge/NVIDIA_Open_Model-green?style=flat-square&logo=nvidia "NVIDIA Open Model"
 [license-openmdw-1.1]: https://img.shields.io/badge/OpenMDW_1.1-purple?style=flat-square "OpenMDW 1.1"
