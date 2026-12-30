@@ -8101,6 +8101,7 @@ Community-maintained leaderboards for tracking and comparing speech models acros
 - [Artificial Analysis — Text-to-Speech Leaderboard](https://artificialanalysis.ai/text-to-speech/leaderboard) — Elo-based speech arena ranking TTS models on each provider's native voices, with API pricing and arena voice counts.
 - [🤗 Open TTS Leaderboard](https://huggingface.co/spaces/hf-audio/open_tts_leaderboard) — Hugging Face community benchmark scoring open TTS models on objective quality, intelligibility and throughput across four evaluation sets, with side-by-side audio comparisons.
 - [tts-bench](https://github.com/5uck1ess/tts-bench) · [Demo](https://5uck1ess.github.io/tts-bench/) — Cross-platform benchmark of 108 local TTS models on speed (TTFA, RTFx, memory), listenable samples and NAQ/UTMOS/WER/SIM scores, plus a blind A/B voting arena for default voices and cloning.
+- [ai-audio-provenance-benchmark-2026](https://github.com/VoxErase/ai-audio-provenance-benchmark-2026) — Open 120-clip CC-BY-4.0 speech & music evaluation set measuring TTS/vocoder 16 kHz shelves, <-80 dBFS OBS noise-gate false positives, C2PA JUMBF manifests, and Audible ACX gates with a zero-dependency MIT Python CLI.
 
 ### Speech-to-Text (ASR)
 
