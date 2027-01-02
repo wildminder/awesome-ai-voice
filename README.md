@@ -8454,6 +8454,12 @@ Community-maintained leaderboards for tracking and comparing speech models acros
 
 - [RVCBench](https://github.com/Nanboy-Ronan/RVCBench) · [Paper (arXiv 2602.00443)](https://arxiv.org/abs/2602.00443) · [Dataset](https://huggingface.co/datasets/Nanboy/RVCBench) · [Demo](https://huggingface.co/spaces/Nanboy/RVCBench) — First large-scale robustness benchmark for voice cloning + speaker privacy: 27 TTS/VC adversary models, 10 dataset configurations, 5 audio protection methods, with standardised speaker-similarity, intelligibility, and perceptual-quality metrics.
 
+
+### AI Music Licensing & Audio Provenance Benchmarks
+
+- [SunoPull AI Music License & Weight Provenance Audit](https://github.com/cherryyan1987/sunopull-ai-music-license-audit) · [Paper (Zenodo DOI)](https://doi.org/10.5281/zenodo.25704186) · [Mendeley Data](https://doi.org/10.17632/pd9d4sm82m.1) · [Dataset](https://huggingface.co/datasets/cherryyan/sunopull-ai-music-license-audit) — Reproducible commercial-licensing and checkpoint-provenance audit across 14 open-source AI music and vocal models, flagging code-vs-weight license divergence and non-commercial weight clauses.
+- [SunoPull Provenance & Spectral Artifact Benchmark](https://github.com/cherryyan1987/sunopull-provenance-benchmark) · [Paper (Zenodo DOI)](https://doi.org/10.5281/zenodo.25472052) · [Mendeley Data v2](https://doi.org/10.17632/2nrky3884k.2) · [Dataset](https://huggingface.co/datasets/cherryyan/sunopull-provenance-benchmark) — 52-track reproducible benchmark measuring clipping, 6–12 kHz spectral shimmer, streaming loudness penalties, and cryptographic co-creation provenance for hybrid human–AI music.
+
 ---
 
 ## Contributing
