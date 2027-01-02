@@ -5954,6 +5954,7 @@ fidelity* (parrot the speaker poorly), rarely both.
 **Links:**
 [![GitHub][link-github]](https://github.com/ZeyueT/AudioX)
 [![GitHub][link-github]](https://github.com/ZeyueT/Audio-Omni)
+[![GitHub][link-github]](https://github.com/NoizAI/AudioX-Turbo)
 [![HuggingFace][link-huggingface]](https://huggingface.co/collections/HKUSTAudio/audiox)
 [![HuggingFace][link-huggingface]](https://huggingface.co/HKUSTAudio/Audio-Omni)
 [![arXiv][link-arxiv]](https://arxiv.org/abs/2503.10522)

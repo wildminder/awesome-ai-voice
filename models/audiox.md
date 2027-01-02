@@ -14,6 +14,7 @@ Audio-Omni is the first end-to-end framework unifying understanding, generation,
 
 - GitHub: https://github.com/ZeyueT/AudioX
 - GitHub: https://github.com/ZeyueT/Audio-Omni
+- GitHub: https://github.com/NoizAI/AudioX-Turbo
 - HuggingFace: https://huggingface.co/collections/HKUSTAudio/audiox
 - HuggingFace: https://huggingface.co/HKUSTAudio/Audio-Omni
 - arXiv: https://arxiv.org/abs/2503.10522
